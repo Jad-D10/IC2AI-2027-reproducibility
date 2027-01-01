@@ -1,0 +1,289 @@
+arm,delay_ms,allocator,training,panel,law,attempts,stops,decisions,guard_counts
+baseline,0,LEX,PIS,A,ABS-M,1920,0,11520000,{}
+baseline,0,LEX,PIS,A,ABS-S,1920,0,11520000,{}
+baseline,0,LEX,PIS,A,LQI-F,1920,0,11520000,{}
+baseline,0,LEX,PIS,A,PID,1920,0,11520000,{}
+baseline,0,LEX,PIS,A,SMC-M,1920,0,11520000,{}
+baseline,0,LEX,PIS,A,SMC-S,1920,0,11520000,{}
+baseline,0,LEX,PIS,B,ABS-M,1920,0,11520000,{}
+baseline,0,LEX,PIS,B,ABS-S,1920,0,11520000,{}
+baseline,0,LEX,PIS,B,LQI-F,1920,0,11520000,{}
+baseline,0,LEX,PIS,B,PID,1920,0,11520000,{}
+baseline,0,LEX,PIS,B,SMC-M,1920,0,11520000,{}
+baseline,0,LEX,PIS,B,SMC-S,1920,0,11520000,{}
+baseline,0,LEX,RLS,A,ABS-M,1920,0,11520000,{}
+baseline,0,LEX,RLS,A,ABS-S,1920,0,11520000,{}
+baseline,0,LEX,RLS,A,LQI-F,1920,0,11520000,{}
+baseline,0,LEX,RLS,A,PID,1920,0,11520000,{}
+baseline,0,LEX,RLS,A,SMC-M,1920,0,11520000,{}
+baseline,0,LEX,RLS,A,SMC-S,1920,0,11520000,{}
+baseline,0,LEX,RLS,B,ABS-M,1920,0,11520000,{}
+baseline,0,LEX,RLS,B,ABS-S,1920,0,11520000,{}
+baseline,0,LEX,RLS,B,LQI-F,1920,0,11520000,{}
+baseline,0,LEX,RLS,B,PID,1920,0,11520000,{}
+baseline,0,LEX,RLS,B,SMC-M,1920,0,11520000,{}
+baseline,0,LEX,RLS,B,SMC-S,1920,0,11520000,{}
+baseline,0,PIS,PIS,A,ABS-M,1920,0,11520000,{}
+baseline,0,PIS,PIS,A,ABS-S,1920,0,11520000,{}
+baseline,0,PIS,PIS,A,LQI-F,1920,1,11518144,"{""roll"": 1}"
+baseline,0,PIS,PIS,A,PID,1920,0,11520000,{}
+baseline,0,PIS,PIS,A,SMC-M,1920,77,11285458,"{""roll"": 77}"
+baseline,0,PIS,PIS,A,SMC-S,1920,0,11520000,{}
+baseline,0,PIS,PIS,B,ABS-M,1920,0,11520000,{}
+baseline,0,PIS,PIS,B,ABS-S,1920,0,11520000,{}
+baseline,0,PIS,PIS,B,LQI-F,1920,1,11517559,"{""roll"": 1}"
+baseline,0,PIS,PIS,B,PID,1920,0,11520000,{}
+baseline,0,PIS,PIS,B,SMC-M,1920,44,11407715,"{""altitude"": 18, ""pitch"": 5, ""roll"": 21}"
+baseline,0,PIS,PIS,B,SMC-S,1920,0,11520000,{}
+baseline,0,PIS,RLS,A,ABS-M,1920,10,11491204,"{""altitude"": 1, ""roll"": 9}"
+baseline,0,PIS,RLS,A,ABS-S,1920,0,11520000,{}
+baseline,0,PIS,RLS,A,LQI-F,1920,4,11514902,"{""pitch"": 1, ""roll"": 3}"
+baseline,0,PIS,RLS,A,PID,1920,1,11518900,"{""roll"": 1}"
+baseline,0,PIS,RLS,A,SMC-M,1920,96,11216891,"{""roll"": 96}"
+baseline,0,PIS,RLS,A,SMC-S,1920,0,11520000,{}
+baseline,0,PIS,RLS,B,ABS-M,1920,8,11498101,"{""altitude"": 7, ""roll"": 1}"
+baseline,0,PIS,RLS,B,ABS-S,1920,0,11520000,{}
+baseline,0,PIS,RLS,B,LQI-F,1920,1,11517448,"{""pitch"": 1}"
+baseline,0,PIS,RLS,B,PID,1920,1,11517294,"{""roll"": 1}"
+baseline,0,PIS,RLS,B,SMC-M,1920,69,11352608,"{""altitude"": 30, ""pitch"": 10, ""roll"": 29}"
+baseline,0,PIS,RLS,B,SMC-S,1920,1,11517432,"{""pitch"": 1}"
+baseline,0,RLS,PIS,A,ABS-M,1920,0,11520000,{}
+baseline,0,RLS,PIS,A,ABS-S,1920,0,11520000,{}
+baseline,0,RLS,PIS,A,LQI-F,1920,0,11520000,{}
+baseline,0,RLS,PIS,A,PID,1920,0,11520000,{}
+baseline,0,RLS,PIS,A,SMC-M,1920,0,11520000,{}
+baseline,0,RLS,PIS,A,SMC-S,1920,0,11520000,{}
+baseline,0,RLS,PIS,B,ABS-M,1920,0,11520000,{}
+baseline,0,RLS,PIS,B,ABS-S,1920,0,11520000,{}
+baseline,0,RLS,PIS,B,LQI-F,1920,0,11520000,{}
+baseline,0,RLS,PIS,B,PID,1920,0,11520000,{}
+baseline,0,RLS,PIS,B,SMC-M,1920,0,11520000,{}
+baseline,0,RLS,PIS,B,SMC-S,1920,0,11520000,{}
+baseline,0,RLS,RLS,A,ABS-M,1920,0,11520000,{}
+baseline,0,RLS,RLS,A,ABS-S,1920,0,11520000,{}
+baseline,0,RLS,RLS,A,LQI-F,1920,0,11520000,{}
+baseline,0,RLS,RLS,A,PID,1920,0,11520000,{}
+baseline,0,RLS,RLS,A,SMC-M,1920,0,11520000,{}
+baseline,0,RLS,RLS,A,SMC-S,1920,0,11520000,{}
+baseline,0,RLS,RLS,B,ABS-M,1920,0,11520000,{}
+baseline,0,RLS,RLS,B,ABS-S,1920,0,11520000,{}
+baseline,0,RLS,RLS,B,LQI-F,1920,0,11520000,{}
+baseline,0,RLS,RLS,B,PID,1920,0,11520000,{}
+baseline,0,RLS,RLS,B,SMC-M,1920,0,11520000,{}
+baseline,0,RLS,RLS,B,SMC-S,1920,0,11520000,{}
+baseline,8,LEX,PIS,A,ABS-M,1920,0,11520000,{}
+baseline,8,LEX,PIS,A,ABS-S,1920,0,11520000,{}
+baseline,8,LEX,PIS,A,LQI-F,1920,0,11520000,{}
+baseline,8,LEX,PIS,A,PID,1920,0,11520000,{}
+baseline,8,LEX,PIS,A,SMC-M,1920,3,11511974,"{""altitude"": 3}"
+baseline,8,LEX,PIS,A,SMC-S,1920,0,11520000,{}
+baseline,8,LEX,PIS,B,ABS-M,1920,0,11520000,{}
+baseline,8,LEX,PIS,B,ABS-S,1920,0,11520000,{}
+baseline,8,LEX,PIS,B,LQI-F,1920,0,11520000,{}
+baseline,8,LEX,PIS,B,PID,1920,0,11520000,{}
+baseline,8,LEX,PIS,B,SMC-M,1920,0,11520000,{}
+baseline,8,LEX,PIS,B,SMC-S,1920,0,11520000,{}
+baseline,8,LEX,RLS,A,ABS-M,1920,0,11520000,{}
+baseline,8,LEX,RLS,A,ABS-S,1920,0,11520000,{}
+baseline,8,LEX,RLS,A,LQI-F,1920,0,11520000,{}
+baseline,8,LEX,RLS,A,PID,1920,0,11520000,{}
+baseline,8,LEX,RLS,A,SMC-M,1920,0,11520000,{}
+baseline,8,LEX,RLS,A,SMC-S,1920,0,11520000,{}
+baseline,8,LEX,RLS,B,ABS-M,1920,0,11520000,{}
+baseline,8,LEX,RLS,B,ABS-S,1920,0,11520000,{}
+baseline,8,LEX,RLS,B,LQI-F,1920,0,11520000,{}
+baseline,8,LEX,RLS,B,PID,1920,0,11520000,{}
+baseline,8,LEX,RLS,B,SMC-M,1920,0,11520000,{}
+baseline,8,LEX,RLS,B,SMC-S,1920,0,11520000,{}
+baseline,8,PIS,PIS,A,ABS-M,1920,3,11511304,"{""roll"": 3}"
+baseline,8,PIS,PIS,A,ABS-S,1920,0,11520000,{}
+baseline,8,PIS,PIS,A,LQI-F,1920,2,11517426,"{""roll"": 2}"
+baseline,8,PIS,PIS,A,PID,1920,2,11516987,"{""roll"": 2}"
+baseline,8,PIS,PIS,A,SMC-M,1920,110,11187223,"{""altitude"": 3, ""roll"": 107}"
+baseline,8,PIS,PIS,A,SMC-S,1920,2,11518710,"{""roll"": 2}"
+baseline,8,PIS,PIS,B,ABS-M,1920,1,11518679,"{""roll"": 1}"
+baseline,8,PIS,PIS,B,ABS-S,1920,4,11510869,"{""roll"": 4}"
+baseline,8,PIS,PIS,B,LQI-F,1920,5,11507335,"{""pitch"": 1, ""roll"": 4}"
+baseline,8,PIS,PIS,B,PID,1920,3,11511824,"{""roll"": 3}"
+baseline,8,PIS,PIS,B,SMC-M,1920,89,11294056,"{""altitude"": 29, ""pitch"": 5, ""roll"": 55}"
+baseline,8,PIS,PIS,B,SMC-S,1920,7,11499571,"{""pitch"": 2, ""roll"": 5}"
+baseline,8,PIS,RLS,A,ABS-M,1920,12,11482059,"{""altitude"": 1, ""roll"": 11}"
+baseline,8,PIS,RLS,A,ABS-S,1920,0,11520000,{}
+baseline,8,PIS,RLS,A,LQI-F,1920,7,11509349,"{""pitch"": 1, ""roll"": 6}"
+baseline,8,PIS,RLS,A,PID,1920,5,11508783,"{""pitch"": 1, ""roll"": 4}"
+baseline,8,PIS,RLS,A,SMC-M,1920,140,11085108,"{""altitude"": 3, ""roll"": 137}"
+baseline,8,PIS,RLS,A,SMC-S,1920,4,11512290,"{""pitch"": 2, ""roll"": 2}"
+baseline,8,PIS,RLS,B,ABS-M,1920,18,11476402,"{""altitude"": 7, ""roll"": 11}"
+baseline,8,PIS,RLS,B,ABS-S,1920,2,11514239,"{""roll"": 2}"
+baseline,8,PIS,RLS,B,LQI-F,1920,4,11509884,"{""pitch"": 1, ""roll"": 3}"
+baseline,8,PIS,RLS,B,PID,1920,13,11484903,"{""pitch"": 1, ""roll"": 12}"
+baseline,8,PIS,RLS,B,SMC-M,1920,130,11197748,"{""altitude"": 47, ""pitch"": 9, ""roll"": 74}"
+baseline,8,PIS,RLS,B,SMC-S,1920,14,11482166,"{""pitch"": 4, ""roll"": 10}"
+baseline,8,RLS,PIS,A,ABS-M,1920,0,11520000,{}
+baseline,8,RLS,PIS,A,ABS-S,1920,0,11520000,{}
+baseline,8,RLS,PIS,A,LQI-F,1920,0,11520000,{}
+baseline,8,RLS,PIS,A,PID,1920,0,11520000,{}
+baseline,8,RLS,PIS,A,SMC-M,1920,3,11512008,"{""altitude"": 3}"
+baseline,8,RLS,PIS,A,SMC-S,1920,0,11520000,{}
+baseline,8,RLS,PIS,B,ABS-M,1920,0,11520000,{}
+baseline,8,RLS,PIS,B,ABS-S,1920,0,11520000,{}
+baseline,8,RLS,PIS,B,LQI-F,1920,0,11520000,{}
+baseline,8,RLS,PIS,B,PID,1920,0,11520000,{}
+baseline,8,RLS,PIS,B,SMC-M,1920,0,11520000,{}
+baseline,8,RLS,PIS,B,SMC-S,1920,0,11520000,{}
+baseline,8,RLS,RLS,A,ABS-M,1920,0,11520000,{}
+baseline,8,RLS,RLS,A,ABS-S,1920,0,11520000,{}
+baseline,8,RLS,RLS,A,LQI-F,1920,0,11520000,{}
+baseline,8,RLS,RLS,A,PID,1920,0,11520000,{}
+baseline,8,RLS,RLS,A,SMC-M,1920,0,11520000,{}
+baseline,8,RLS,RLS,A,SMC-S,1920,0,11520000,{}
+baseline,8,RLS,RLS,B,ABS-M,1920,0,11520000,{}
+baseline,8,RLS,RLS,B,ABS-S,1920,0,11520000,{}
+baseline,8,RLS,RLS,B,LQI-F,1920,0,11520000,{}
+baseline,8,RLS,RLS,B,PID,1920,0,11520000,{}
+baseline,8,RLS,RLS,B,SMC-M,1920,0,11520000,{}
+baseline,8,RLS,RLS,B,SMC-S,1920,0,11520000,{}
+screened,0,LEX,PIS,A,ABS-M,1920,0,11520000,{}
+screened,0,LEX,PIS,A,ABS-S,1920,0,11520000,{}
+screened,0,LEX,PIS,A,LQI-F,1920,0,11520000,{}
+screened,0,LEX,PIS,A,PID,1920,0,11520000,{}
+screened,0,LEX,PIS,A,SMC-M,1920,1,11517215,"{""altitude"": 1}"
+screened,0,LEX,PIS,A,SMC-S,1920,0,11520000,{}
+screened,0,LEX,PIS,B,ABS-M,1920,0,11520000,{}
+screened,0,LEX,PIS,B,ABS-S,1920,0,11520000,{}
+screened,0,LEX,PIS,B,LQI-F,1920,0,11520000,{}
+screened,0,LEX,PIS,B,PID,1920,0,11520000,{}
+screened,0,LEX,PIS,B,SMC-M,1920,0,11520000,{}
+screened,0,LEX,PIS,B,SMC-S,1920,0,11520000,{}
+screened,0,LEX,RLS,A,ABS-M,1920,0,11520000,{}
+screened,0,LEX,RLS,A,ABS-S,1920,0,11520000,{}
+screened,0,LEX,RLS,A,LQI-F,1920,0,11520000,{}
+screened,0,LEX,RLS,A,PID,1920,0,11520000,{}
+screened,0,LEX,RLS,A,SMC-M,1920,0,11520000,{}
+screened,0,LEX,RLS,A,SMC-S,1920,0,11520000,{}
+screened,0,LEX,RLS,B,ABS-M,1920,0,11520000,{}
+screened,0,LEX,RLS,B,ABS-S,1920,0,11520000,{}
+screened,0,LEX,RLS,B,LQI-F,1920,0,11520000,{}
+screened,0,LEX,RLS,B,PID,1920,0,11520000,{}
+screened,0,LEX,RLS,B,SMC-M,1920,0,11520000,{}
+screened,0,LEX,RLS,B,SMC-S,1920,0,11520000,{}
+screened,0,PIS,PIS,A,ABS-M,1920,2,11514772,"{""roll"": 2}"
+screened,0,PIS,PIS,A,ABS-S,1920,0,11520000,{}
+screened,0,PIS,PIS,A,LQI-F,1920,0,11520000,{}
+screened,0,PIS,PIS,A,PID,1920,0,11520000,{}
+screened,0,PIS,PIS,A,SMC-M,1920,75,11291355,"{""roll"": 75}"
+screened,0,PIS,PIS,A,SMC-S,1920,0,11520000,{}
+screened,0,PIS,PIS,B,ABS-M,1920,1,11518122,"{""roll"": 1}"
+screened,0,PIS,PIS,B,ABS-S,1920,0,11520000,{}
+screened,0,PIS,PIS,B,LQI-F,1920,0,11520000,{}
+screened,0,PIS,PIS,B,PID,1920,0,11520000,{}
+screened,0,PIS,PIS,B,SMC-M,1920,48,11406008,"{""altitude"": 18, ""pitch"": 8, ""roll"": 22}"
+screened,0,PIS,PIS,B,SMC-S,1920,0,11520000,{}
+screened,0,PIS,RLS,A,ABS-M,1920,2,11516489,"{""roll"": 2}"
+screened,0,PIS,RLS,A,ABS-S,1920,1,11518902,"{""roll"": 1}"
+screened,0,PIS,RLS,A,LQI-F,1920,1,11518916,"{""roll"": 1}"
+screened,0,PIS,RLS,A,PID,1920,2,11517805,"{""roll"": 2}"
+screened,0,PIS,RLS,A,SMC-M,1920,85,11252588,"{""roll"": 85}"
+screened,0,PIS,RLS,A,SMC-S,1920,1,11518916,"{""roll"": 1}"
+screened,0,PIS,RLS,B,ABS-M,1920,0,11520000,{}
+screened,0,PIS,RLS,B,ABS-S,1920,1,11517275,"{""roll"": 1}"
+screened,0,PIS,RLS,B,LQI-F,1920,0,11520000,{}
+screened,0,PIS,RLS,B,PID,1920,3,11512099,"{""pitch"": 1, ""roll"": 2}"
+screened,0,PIS,RLS,B,SMC-M,1920,63,11386910,"{""altitude"": 17, ""pitch"": 11, ""roll"": 35}"
+screened,0,PIS,RLS,B,SMC-S,1920,3,11512248,"{""pitch"": 2, ""roll"": 1}"
+screened,0,RLS,PIS,A,ABS-M,1920,0,11520000,{}
+screened,0,RLS,PIS,A,ABS-S,1920,0,11520000,{}
+screened,0,RLS,PIS,A,LQI-F,1920,0,11520000,{}
+screened,0,RLS,PIS,A,PID,1920,0,11520000,{}
+screened,0,RLS,PIS,A,SMC-M,1920,1,11517219,"{""altitude"": 1}"
+screened,0,RLS,PIS,A,SMC-S,1920,0,11520000,{}
+screened,0,RLS,PIS,B,ABS-M,1920,0,11520000,{}
+screened,0,RLS,PIS,B,ABS-S,1920,0,11520000,{}
+screened,0,RLS,PIS,B,LQI-F,1920,0,11520000,{}
+screened,0,RLS,PIS,B,PID,1920,0,11520000,{}
+screened,0,RLS,PIS,B,SMC-M,1920,0,11520000,{}
+screened,0,RLS,PIS,B,SMC-S,1920,0,11520000,{}
+screened,0,RLS,RLS,A,ABS-M,1920,0,11520000,{}
+screened,0,RLS,RLS,A,ABS-S,1920,0,11520000,{}
+screened,0,RLS,RLS,A,LQI-F,1920,0,11520000,{}
+screened,0,RLS,RLS,A,PID,1920,0,11520000,{}
+screened,0,RLS,RLS,A,SMC-M,1920,0,11520000,{}
+screened,0,RLS,RLS,A,SMC-S,1920,0,11520000,{}
+screened,0,RLS,RLS,B,ABS-M,1920,0,11520000,{}
+screened,0,RLS,RLS,B,ABS-S,1920,0,11520000,{}
+screened,0,RLS,RLS,B,LQI-F,1920,0,11520000,{}
+screened,0,RLS,RLS,B,PID,1920,0,11520000,{}
+screened,0,RLS,RLS,B,SMC-M,1920,0,11520000,{}
+screened,0,RLS,RLS,B,SMC-S,1920,0,11520000,{}
+screened,8,LEX,PIS,A,ABS-M,1920,0,11520000,{}
+screened,8,LEX,PIS,A,ABS-S,1920,0,11520000,{}
+screened,8,LEX,PIS,A,LQI-F,1920,0,11520000,{}
+screened,8,LEX,PIS,A,PID,1920,0,11520000,{}
+screened,8,LEX,PIS,A,SMC-M,1920,0,11520000,{}
+screened,8,LEX,PIS,A,SMC-S,1920,0,11520000,{}
+screened,8,LEX,PIS,B,ABS-M,1920,0,11520000,{}
+screened,8,LEX,PIS,B,ABS-S,1920,0,11520000,{}
+screened,8,LEX,PIS,B,LQI-F,1920,0,11520000,{}
+screened,8,LEX,PIS,B,PID,1920,0,11520000,{}
+screened,8,LEX,PIS,B,SMC-M,1920,0,11520000,{}
+screened,8,LEX,PIS,B,SMC-S,1920,0,11520000,{}
+screened,8,LEX,RLS,A,ABS-M,1920,0,11520000,{}
+screened,8,LEX,RLS,A,ABS-S,1920,0,11520000,{}
+screened,8,LEX,RLS,A,LQI-F,1920,0,11520000,{}
+screened,8,LEX,RLS,A,PID,1920,0,11520000,{}
+screened,8,LEX,RLS,A,SMC-M,1920,0,11520000,{}
+screened,8,LEX,RLS,A,SMC-S,1920,0,11520000,{}
+screened,8,LEX,RLS,B,ABS-M,1920,0,11520000,{}
+screened,8,LEX,RLS,B,ABS-S,1920,0,11520000,{}
+screened,8,LEX,RLS,B,LQI-F,1920,0,11520000,{}
+screened,8,LEX,RLS,B,PID,1920,0,11520000,{}
+screened,8,LEX,RLS,B,SMC-M,1920,0,11520000,{}
+screened,8,LEX,RLS,B,SMC-S,1920,0,11520000,{}
+screened,8,PIS,PIS,A,ABS-M,1920,3,11512388,"{""roll"": 3}"
+screened,8,PIS,PIS,A,ABS-S,1920,0,11520000,{}
+screened,8,PIS,PIS,A,LQI-F,1920,0,11520000,{}
+screened,8,PIS,PIS,A,PID,1920,0,11520000,{}
+screened,8,PIS,PIS,A,SMC-M,1920,103,11211181,"{""altitude"": 3, ""roll"": 100}"
+screened,8,PIS,PIS,A,SMC-S,1920,4,11517420,"{""roll"": 4}"
+screened,8,PIS,PIS,B,ABS-M,1920,1,11518086,"{""altitude"": 1}"
+screened,8,PIS,PIS,B,ABS-S,1920,2,11514542,"{""roll"": 2}"
+screened,8,PIS,PIS,B,LQI-F,1920,2,11514546,"{""roll"": 2}"
+screened,8,PIS,PIS,B,PID,1920,5,11506464,"{""roll"": 5}"
+screened,8,PIS,PIS,B,SMC-M,1920,88,11291453,"{""altitude"": 26, ""pitch"": 2, ""roll"": 60}"
+screened,8,PIS,PIS,B,SMC-S,1920,8,11497069,"{""roll"": 8}"
+screened,8,PIS,RLS,A,ABS-M,1920,5,11509510,"{""roll"": 5}"
+screened,8,PIS,RLS,A,ABS-S,1920,2,11518268,"{""roll"": 2}"
+screened,8,PIS,RLS,A,LQI-F,1920,4,11514349,"{""roll"": 4}"
+screened,8,PIS,RLS,A,PID,1920,4,11515649,"{""roll"": 4}"
+screened,8,PIS,RLS,A,SMC-M,1920,121,11148788,"{""altitude"": 1, ""roll"": 120}"
+screened,8,PIS,RLS,A,SMC-S,1920,8,11512214,"{""pitch"": 3, ""roll"": 5}"
+screened,8,PIS,RLS,B,ABS-M,1920,2,11515131,"{""altitude"": 1, ""roll"": 1}"
+screened,8,PIS,RLS,B,ABS-S,1920,5,11507724,"{""roll"": 5}"
+screened,8,PIS,RLS,B,LQI-F,1920,3,11512118,"{""roll"": 3}"
+screened,8,PIS,RLS,B,PID,1920,7,11501030,"{""pitch"": 1, ""roll"": 6}"
+screened,8,PIS,RLS,B,SMC-M,1920,111,11257804,"{""altitude"": 36, ""pitch"": 7, ""roll"": 68}"
+screened,8,PIS,RLS,B,SMC-S,1920,12,11486892,"{""pitch"": 2, ""roll"": 10}"
+screened,8,RLS,PIS,A,ABS-M,1920,0,11520000,{}
+screened,8,RLS,PIS,A,ABS-S,1920,0,11520000,{}
+screened,8,RLS,PIS,A,LQI-F,1920,0,11520000,{}
+screened,8,RLS,PIS,A,PID,1920,0,11520000,{}
+screened,8,RLS,PIS,A,SMC-M,1920,0,11520000,{}
+screened,8,RLS,PIS,A,SMC-S,1920,0,11520000,{}
+screened,8,RLS,PIS,B,ABS-M,1920,0,11520000,{}
+screened,8,RLS,PIS,B,ABS-S,1920,0,11520000,{}
+screened,8,RLS,PIS,B,LQI-F,1920,0,11520000,{}
+screened,8,RLS,PIS,B,PID,1920,0,11520000,{}
+screened,8,RLS,PIS,B,SMC-M,1920,0,11520000,{}
+screened,8,RLS,PIS,B,SMC-S,1920,0,11520000,{}
+screened,8,RLS,RLS,A,ABS-M,1920,0,11520000,{}
+screened,8,RLS,RLS,A,ABS-S,1920,0,11520000,{}
+screened,8,RLS,RLS,A,LQI-F,1920,0,11520000,{}
+screened,8,RLS,RLS,A,PID,1920,0,11520000,{}
+screened,8,RLS,RLS,A,SMC-M,1920,0,11520000,{}
+screened,8,RLS,RLS,A,SMC-S,1920,0,11520000,{}
+screened,8,RLS,RLS,B,ABS-M,1920,0,11520000,{}
+screened,8,RLS,RLS,B,ABS-S,1920,0,11520000,{}
+screened,8,RLS,RLS,B,LQI-F,1920,0,11520000,{}
+screened,8,RLS,RLS,B,PID,1920,0,11520000,{}
+screened,8,RLS,RLS,B,SMC-M,1920,0,11520000,{}
+screened,8,RLS,RLS,B,SMC-S,1920,0,11520000,{}

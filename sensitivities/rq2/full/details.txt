@@ -1,0 +1,20 @@
+Nearest screened proposal to 1 at each endpoint
+{'tag': 'screened.16.PID.RLS.17', 'delay_ms': 0, 'evaluation': 108, 'radius': np.float64(0.9999999032783988), 'abs_gap': np.float64(9.672160117268902e-08), 'admitted': 1}
+{'tag': 'screened.16.PID.RLS.17', 'delay_ms': 8, 'evaluation': 108, 'radius': np.float64(0.9999999032783992), 'abs_gap': np.float64(9.672160083962211e-08), 'admitted': 1}
+baseline 0 PIS Counter({'decisions': 275593656, 'attempts': 46080, 'stops': 314}) Counter({'roll': 240, 'altitude': 56, 'pitch': 18})
+baseline 0 LEX Counter({'decisions': 276480000, 'attempts': 46080}) Counter()
+baseline 0 RLS Counter({'decisions': 276480000, 'attempts': 46080}) Counter()
+baseline 8 PIS Counter({'decisions': 274896915, 'attempts': 46080, 'stops': 577}) Counter({'roll': 460, 'altitude': 90, 'pitch': 27})
+baseline 8 LEX Counter({'decisions': 276471974, 'attempts': 46080, 'stops': 3}) Counter({'altitude': 3})
+baseline 8 RLS Counter({'decisions': 276472008, 'attempts': 46080, 'stops': 3}) Counter({'altitude': 3})
+screened 0 PIS Counter({'decisions': 275702405, 'attempts': 46080, 'stops': 288}) Counter({'roll': 231, 'altitude': 35, 'pitch': 22})
+screened 0 LEX Counter({'decisions': 276477215, 'attempts': 46080, 'stops': 1}) Counter({'altitude': 1})
+screened 0 RLS Counter({'decisions': 276477219, 'attempts': 46080, 'stops': 1}) Counter({'altitude': 1})
+screened 8 PIS Counter({'decisions': 275142626, 'attempts': 46080, 'stops': 500}) Counter({'roll': 417, 'altitude': 68, 'pitch': 15})
+screened 8 LEX Counter({'decisions': 276480000, 'attempts': 46080}) Counter()
+screened 8 RLS Counter({'decisions': 276480000, 'attempts': 46080}) Counter()
+Total Counter({'decisions': 3313154018, 'attempts': 552960, 'stops': 1687})
+
+real	0m9.962s
+user	0m9.851s
+sys	0m0.100s

@@ -1,0 +1,5 @@
+{"atol": 1e-10, "attempts": 82944, "counts": 3276, "crossed_intervals": 36, "differences_rows": 4, "draws": 5000, "interactions_rows": 8, "level_rows": 48, "max_abs_error": 2.842170943040401e-14, "numeric_fields": 1392, "pair_rows": 96, "splits": 3, "status": "pass"}
+
+real	0m5.769s
+user	0m5.784s
+sys	0m0.375s

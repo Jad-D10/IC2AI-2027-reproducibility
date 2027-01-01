@@ -1,0 +1,8 @@
+Checked all proposal streams, training costs, validation axes, gains and guards. Max T loss error 0.0
+Historical EE matched ABS-M/S: 1 4 5 6 7 8 9 10 11 13 14 16 18 20
+Actual C8 selector matches all 1,440 choices incl unsupported pairs.
+Selected candidate roles 514 EE 223 unique law-gain 507 simulator calls 97344
+
+real	0m9.890s
+user	0m9.208s
+sys	0m0.635s

@@ -1,0 +1,29 @@
+{
+  "c5_sha256sums": "d47c96bae88e47e3a4d785e8d8f216ef191067ab4a30bea565051551bd3c98e4",
+  "numpy": "2.3.5",
+  "splits": 20,
+  "seeds": [
+    17,
+    34,
+    51
+  ],
+  "laws": {
+    "PID": 12,
+    "LQI-F": 87,
+    "ABS-S": 12,
+    "ABS-M": 13,
+    "SMC-S": 12,
+    "SMC-M": 9
+  },
+  "policies": [
+    "PIS",
+    "RLS"
+  ],
+  "starts": 720,
+  "design_hash_matches": 720,
+  "loss_hash_matches": 720,
+  "validation_hash_matches": 720,
+  "proposals": 115920,
+  "selections_verified": 240,
+  "method": "CMA replay using archived training losses, checked against original NPY hashes and development ledgers. No simulator calls."
+}

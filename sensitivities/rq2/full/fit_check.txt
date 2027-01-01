@@ -1,0 +1,5 @@
+{"starts": 1440, "proposals": 231840, "conditions": 750108, "fits": 480, "infeasible": 0}
+
+real	0m9.411s
+user	0m9.150s
+sys	0m0.204s

@@ -1,0 +1,46 @@
+> python check_reported_values.py
+ABS M/S T1 -5.602165611049769 -9.085226971613311 -1.9238372225768083
+ABS M/S T2 -5.6094440738521705 -8.948945802539269 -2.064908343351551
+Allocator interaction short primary 2.6094413815903157
+Allocator interaction short repeat 2.7130094716940176
+Allocator interaction final primary 2.5363700088444623
+Allocator interaction final repeat 2.593462354907455
+Stops 0 P 447
+Stops 0 L 1
+Stops 0 R 1
+Stops 8 P 811
+Stops 8 L 17
+Stops 8 R 16
+PASS: archived headline estimates and counts, not independent simulation
+
+> python check_archived_comparisons.py
+ABS M/S T1 -5.602165611
+ABS M/S T2 -5.609444074
+allocation short primary 2.609441382
+allocation short repeat 2.713009472
+allocation final primary 2.536370009
+allocation final repeat 2.593462355
+allocation delay 0 primary 2.536370009
+allocation delay 0 repeat 2.593462355
+allocation delay 8 primary 8.157119284
+allocation delay 8 repeat 9.590444411
+restricted N1 F/D 1.207741153
+restricted N1 CF/CD 1.202844235
+restricted N2 F/D 1.042592959
+restricted N2 CF/CD 0.985997245
+retrospective H/CD N1 -4.458913732
+retrospective H/CF N1 -6.017401761
+retrospective H/CD N2 -4.765000249
+retrospective H/CF N2 -6.136891659
+LQI equal_7206 0.982028069
+LQI extra_52244 0.982028069
+LQI cpu_90 0.843858614
+direct F/D P0 1.380501938
+direct H/D P0 -5.919908331
+direct F/D P1 1.023837124
+direct H/D P1 -4.656779121
+H-constrained F/D 0.569463076
+H-constrained F4/D 0.417650984
+H-constrained D/H -4.215261102
+Representative allocation block integrity: 82673 complete records
+PASS: selected point estimates from archived split/case records; no new fits or uncertainty draws.

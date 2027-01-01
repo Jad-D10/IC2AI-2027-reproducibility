@@ -1,0 +1,177 @@
+Checking . verification/check.py
+Verified prior inventory and 2225 member identities including 42 documented release edits
+Verified all 282 original checkout hashes and historical manifest hashes, 126 using CRLF serialization
+rq1 {'omitted': 8, 'edited': 8, 'identical': 100}
+rq2 {'edited': 9, 'omitted': 3, 'identical': 126}
+Matched RQ1 estimates and changes {('T1', 'EE'): (14, -5.6, -9.09, -1.92), ('T1', 'TT'): (16, -2.18, -4.69, 0.45), ('T2', 'EE'): (14, -5.61, -8.95, -2.06), ('T2', 'TT'): (16, -2.48, -4.78, 0.06)} {'T1': (12, 3.79, -1.06, 8.33), 'T2': (12, 3.51, -1.29, 8.11)}
+Screened RQ2 interactions {('A', '0'): (2.05, 1.26, 3.02), ('A', '8'): (3.04, 2.06, 4.14), ('B', '0'): (2.04, 1.47, 2.81), ('B', '8'): (3.01, 2.2, 3.92)}
+
+Checking . check_reported_values.py
+ABS M/S T1 -5.602165611049769 -9.085226971613311 -1.9238372225768083
+ABS M/S T2 -5.6094440738521705 -8.948945802539269 -2.064908343351551
+Allocator interaction short primary 2.6094413815903157
+Allocator interaction short repeat 2.7130094716940176
+Allocator interaction final primary 2.5363700088444623
+Allocator interaction final repeat 2.593462354907455
+Stops 0 P 447
+Stops 0 L 1
+Stops 0 R 1
+Stops 8 P 811
+Stops 8 L 17
+Stops 8 R 16
+PASS: archived headline estimates and counts, not independent simulation
+
+Checking . check_archived_comparisons.py
+ABS M/S T1 -5.602165611
+ABS M/S T2 -5.609444074
+allocation short primary 2.609441382
+allocation short repeat 2.713009472
+allocation final primary 2.536370009
+allocation final repeat 2.593462355
+allocation delay 0 primary 2.536370009
+allocation delay 0 repeat 2.593462355
+allocation delay 8 primary 8.157119284
+allocation delay 8 repeat 9.590444411
+restricted N1 F/D 1.207741153
+restricted N1 CF/CD 1.202844235
+restricted N2 F/D 1.042592959
+restricted N2 CF/CD 0.985997245
+retrospective H/CD N1 -4.458913732
+retrospective H/CF N1 -6.017401761
+retrospective H/CD N2 -4.765000249
+retrospective H/CF N2 -6.136891659
+LQI equal_7206 0.982028069
+LQI extra_52244 0.982028069
+LQI cpu_90 0.843858614
+direct F/D P0 1.380501938
+direct H/D P0 -5.919908331
+direct F/D P1 1.023837124
+direct H/D P1 -4.656779121
+H-constrained F/D 0.569463076
+H-constrained F4/D 0.417650984
+H-constrained D/H -4.215261102
+Representative allocation block integrity: 82673 complete records
+PASS: selected point estimates from archived split/case records; no new fits or uncertainty draws.
+
+Checking sensitivities calibration.py
+Verified development calibration on 3,840 conditions and 239 distinct within-cell offers {'Je': 1.267424062366226, 'Jt': 0.588104395027724, 'V': 2800.126404328067, 'X': 0.37521303143605833, 'Jt_to_Je': 2.1551004771975526, 'lambda': 0.44186101360587265}
+
+Checking . replay/restore.py
+Verified and restored allocation-training
+Verified and restored constrained-pid-refinement
+Verified and restored delay-sensitivity
+Verified and restored lqi-budget
+Verified and restored nonlinear-budget
+Verified and restored nonlinear-feedback
+Verified and restored nonlinear-three-way
+Verified and restored pid-budget
+Verified and restored restricted-linear
+Verified and restored structured-pid-evaluation
+Verified and restored structured-pid-fit
+Verified and restored structured-pid-handoff
+Verified and restored supporting-extra
+Verified and restored supporting-source
+Verified all 2225 files against their release hashes.
+Historical identifiers in some metadata/source paths have been anonymized; see README.
+
+Checking sensitivities/rq1 replay.py
+Verified 67 preserved files and 63 original lock entries.
+Verified 840 starts, 135,240 saved proposals, 13,440 validation conditions and both loss definitions.
+Verified 1440 choices and 514 selected roles, including 223 EE roles.
+Verified assessment receipt {"calls": 97344, "decisions": 584064000, "role_attempts": 98688, "role_stops": 0, "stops": 0}
+Recomputing 5,000 crossed draws for each panel, with common and separate support.
+Verified tables/support.csv (288 rows, max absolute difference 0).
+Verified tables/by_split.csv (5760 rows, max absolute difference 0).
+Verified tables/paired.csv (6624 rows, max absolute difference 0).
+Verified tables/changes.csv (9108 rows, max absolute difference 0).
+Verified tables/change_splits.csv (7920 rows, max absolute difference 0).
+Verified tables/coverage.csv (144 rows, max absolute difference 0).
+Verified ancillary/robustness.csv (1440 rows, max absolute difference 0).
+Verified ancillary/gap.csv (192 rows, max absolute difference 0).
+{"ABS_MS": {"attempts": 24576, "max_abs_difference_change_pp": 5.329070518200751e-15, "max_abs_difference_paired": 4.547473508864641e-13, "paired_rows": 256, "selected_roles": 128, "tt_minus_ee_rows": 64}, "EE_C8": {"archived_rows": 828, "max_abs_difference": 1.4210854715202004e-14, "pair_rule_panel_cells": 36, "unsupported_cells": 0}, "draws": 5000, "status": "pass"}
+PASS. Archive-only replay took 129.4 s. No simulations or fits.
+
+Checking sensitivities/rq2 replay.py
+Verified 35 restored reference files and original plan parameters
+pilot zero-delay selected baseline matches C5 on 20736 attempts
+extension zero-delay selected baseline matches C5 on 117504 attempts
+Verified 720 baseline starts and 1440 feasible candidate gains
+pilot per-condition costs and guard records passed
+pilot {'attempts': 82944, 'stops': 199, 'decisions': 497126181} ordered role, guard and score checks passed
+extension per-condition costs and guard records passed
+extension {'attempts': 470016, 'stops': 1488, 'decisions': 2816027837} ordered role, guard and score checks passed
+720 archived selections, 710 distinct gains. Exact signs and audit radii computed.
+aca8add2dfcb9ee34d69781b916fda09ec228f4f0565c3bf5ac3dbd36e5d61de screen_reference.csv
+C5-X archived validation winners. C7-B gain hashes verified against all 720 locks.
+C7 audit integer Schur versus candidate screen, strict rho < 1 at both delays.
+Absolute numerical verification tolerance 1e-10 plus 5e-10 for rounded bounds.
+Reference SHA256 aca8add2dfcb9ee34d69781b916fda09ec228f4f0565c3bf5ac3dbd36e5d61de
+Mismatch counts {'exact0': 0, 'exact8': 0, 'rho0': 0, 'rho8': 0, 'c7b': 0, 'counts': 0, 'bounds': 0}
+Max abs_audit0 2.4202861936828413e-14
+Max abs_audit8 5.551115123125783e-15
+Max abs_c7b0 5.021538740379583e-13
+Max absolute difference vs 144 printed bounds 4.987483759322231e-10
+Min abs(rho - 1) by delay 4.773684950665213e-07 5.259239745925015e-07
+stage train n outside0 outside8
+short PIS 120 0 52
+short RLS 120 0 27
+first PIS 120 0 102
+first RLS 120 0 93
+final PIS 120 0 106
+final RLS 120 0 95
+PASS 1440/1440 exact sign agreements.
+baseline roles 36 feasible 36 infeasible 0
+0 ms checked 36 strict passes 36 sign mismatches 0 max abs radius gap 3.3306690738754696e-15
+8 ms checked 36 strict passes 24 sign mismatches 0 max abs radius gap 4.773959005888173e-15
+screened roles 36 feasible 36 infeasible 0
+0 ms checked 36 strict passes 36 sign mismatches 0 max abs radius gap 3.774758283725532e-15
+8 ms checked 36 strict passes 36 sign mismatches 0 max abs radius gap 3.1086244689504383e-15
+PASS all feasible winners verified. All feasible screened gains strict at both delays.
+baseline roles 204 feasible 204 infeasible 0
+0 ms checked 204 strict passes 204 sign mismatches 0 max abs radius gap 9.325873406851315e-15
+8 ms checked 204 strict passes 137 sign mismatches 0 max abs radius gap 4.884981308350689e-15
+screened roles 204 feasible 204 infeasible 0
+0 ms checked 204 strict passes 204 sign mismatches 0 max abs radius gap 6.439293542825908e-15
+8 ms checked 204 strict passes 204 sign mismatches 0 max abs radius gap 4.3298697960381105e-15
+PASS all feasible winners verified. All feasible screened gains strict at both delays.
+All decisions agree: 1292 distinct proposal roles, 2584 endpoint signs
+0 ms minimum distance to one 9.672160117268902e-08
+8 ms minimum distance to one 9.672160083962211e-08
+Outside only at 0 ms: [{'tag': 'screened.13.PID.RLS.17', 'evaluation': 128, 'rho0': 1.0000547714650787, 'rho8': 0.9999971344479743, 'nearest0': 0, 'nearest8': 0, 'outside_only0': 1, 'exact0': 0, 'exact8': 1, 'admitted': 0}]
+Verified archived screen, selected signs and boundary table
+pilot proposal and selection checks {'starts': 216, 'proposals': 34776, 'conditions': 113788, 'fits': 72, 'infeasible': 0}
+Computed B PID 3 splits
+Computed A PID 3 splits
+Computed A LQI-F 3 splits
+Computed A all 3 splits
+Computed B LQI-F 3 splits
+Computed B all 3 splits
+Computed A ABS-S 3 splits
+Computed B ABS-S 3 splits
+Computed A ABS-M 3 splits
+Computed B ABS-M 3 splits
+Computed A SMC-S 3 splits
+Computed B SMC-S 3 splits
+Computed A SMC-M 3 splits
+Computed B SMC-M 3 splits
+pilot tables 9 rows 11578 maximum absolute difference 0.0
+pilot independent pooled check {'atol': 1e-10, 'attempts': 82944, 'counts': 3276, 'crossed_intervals': 36, 'differences_rows': 4, 'draws': 5000, 'interactions_rows': 8, 'level_rows': 48, 'max_abs_error': 2.842170943040401e-14, 'numeric_fields': 1392, 'pair_rows': 96, 'splits': 3, 'status': 'pass'}
+full proposal and selection checks {'starts': 1440, 'proposals': 231840, 'conditions': 750108, 'fits': 480, 'infeasible': 0}
+Computed A PID 20 splits
+Computed B PID 20 splits
+Computed A LQI-F 20 splits
+Computed B LQI-F 20 splits
+Computed B all 20 splits
+Computed A all 20 splits
+Computed A ABS-S 20 splits
+Computed A ABS-M 20 splits
+Computed B ABS-M 20 splits
+Computed B ABS-S 20 splits
+Computed B SMC-S 20 splits
+Computed A SMC-M 20 splits
+Computed A SMC-S 20 splits
+Computed B SMC-M 20 splits
+full tables 13 rows 28570 maximum absolute difference 0.0
+full independent pooled check {'atol': 1e-10, 'attempts': 552960, 'counts': 3276, 'crossed_intervals': 36, 'differences_rows': 4, 'draws': 5000, 'interactions_rows': 8, 'level_rows': 48, 'max_abs_error': 2.842170943040401e-14, 'numeric_fields': 1392, 'pair_rows': 96, 'splits': 20, 'status': 'pass'}
+PASS. RQ2 archive replay complete in 499.9 s.
+PASS. Requested archived comparisons verified without simulation or refitting.

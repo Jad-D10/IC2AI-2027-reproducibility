@@ -1,0 +1,19 @@
+{
+  "batch": "B1",
+  "calls": 22656,
+  "checked_traces": 236,
+  "cpu": 97.94457891399998,
+  "elapsed": 25.805023021000125,
+  "eligible_slots": 815,
+  "lock": "3e03528de449f0d34adcaf96bb04764a93bf701d674bffbc9f2e87f522acb56b",
+  "max_request_residual": [
+    7.274181257344026e-12,
+    2.3092638912203256e-14
+  ],
+  "sha256": "a86abc54a3712f14c184631c43bc845fffe47ee91738c26e639f5dbfc1388283",
+  "slot_scenarios": 78240,
+  "stops": 0,
+  "unique_matrices": 236,
+  "wall_sum": 98.92384230100106,
+  "workers": 4
+}

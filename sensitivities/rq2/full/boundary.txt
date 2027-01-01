@@ -1,0 +1,8 @@
+All decisions agree: 1292 distinct proposal roles, 2584 endpoint signs
+0 ms minimum distance to one 9.672160117268902e-08
+8 ms minimum distance to one 9.672160083962211e-08
+Outside only at 0 ms: [{'tag': 'screened.13.PID.RLS.17', 'evaluation': 128, 'rho0': 1.0000547714650787, 'rho8': 0.9999971344479743, 'nearest0': 0, 'nearest8': 0, 'outside_only0': 1, 'exact0': 0, 'exact8': 1, 'admitted': 0}]
+
+real	2m49.331s
+user	2m9.313s
+sys	0m1.300s

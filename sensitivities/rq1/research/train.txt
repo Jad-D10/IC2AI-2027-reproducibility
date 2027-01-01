@@ -1,0 +1,26 @@
+2026-12-31T19:08:01.782628+00:00 aligned search, four workers, 20 splits
+2026-12-31T19:08:38.193129+00:00 sealed 1 of 20, elapsed seconds 36.41
+2026-12-31T19:09:05.431882+00:00 sealed 2 of 20, elapsed seconds 63.65
+2026-12-31T19:09:40.429204+00:00 sealed 3 of 20, elapsed seconds 98.65
+2026-12-31T19:10:10.049600+00:00 sealed 4 of 20, elapsed seconds 128.27
+2026-12-31T19:10:43.556006+00:00 sealed 5 of 20, elapsed seconds 161.77
+2026-12-31T19:11:19.086212+00:00 sealed 6 of 20, elapsed seconds 197.3
+2026-12-31T19:11:55.805774+00:00 sealed 7 of 20, elapsed seconds 234.02
+2026-12-31T19:12:25.276253+00:00 sealed 8 of 20, elapsed seconds 263.49
+2026-12-31T19:12:56.926659+00:00 sealed 9 of 20, elapsed seconds 295.14
+2026-12-31T19:13:37.299408+00:00 sealed 10 of 20, elapsed seconds 335.52
+2026-12-31T19:14:10.188645+00:00 sealed 11 of 20, elapsed seconds 368.41
+2026-12-31T19:14:40.966929+00:00 sealed 12 of 20, elapsed seconds 399.18
+2026-12-31T19:15:21.623203+00:00 sealed 13 of 20, elapsed seconds 439.84
+2026-12-31T19:15:47.725064+00:00 sealed 14 of 20, elapsed seconds 465.94
+2026-12-31T19:16:19.557088+00:00 sealed 15 of 20, elapsed seconds 497.77
+2026-12-31T19:16:45.414472+00:00 sealed 16 of 20, elapsed seconds 523.63
+2026-12-31T19:17:11.098689+00:00 sealed 17 of 20, elapsed seconds 549.32
+2026-12-31T19:17:38.480900+00:00 sealed 18 of 20, elapsed seconds 576.7
+2026-12-31T19:18:06.456733+00:00 sealed 19 of 20, elapsed seconds 604.67
+2026-12-31T19:18:32.950251+00:00 sealed 20 of 20, elapsed seconds 631.17
+{'start': '2026-12-31T19:08:01.782628+00:00', 'end': '2026-12-31T19:18:33.535451+00:00', 'wall_s': 631.7529132219988, 'workers': 4, 'per_arm_proposals': 67620, 'simulations_T': 270480, 'validation_T': 6720, 'train_stops_T': 1244, 'validation_stops_T': 8, 'max_validation_kkt': 8.310019339319297e-14, 'training_cpu_s': 2142.303518728, 'validation_cpu_s': 68.91619860599988}
+
+real	10m32.658s
+user	37m5.000s
+sys	0m3.976s

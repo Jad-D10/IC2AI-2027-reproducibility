@@ -1,0 +1,56 @@
+{
+ "account": {
+  "assessment_flights": 14976,
+  "assessment_stops": 0,
+  "cap_flights": 192,
+  "cap_stops": 0,
+  "charged": 180480,
+  "evaluations": 156,
+  "total_flights": 381744,
+  "train_flights": 349680,
+  "train_stops": 0,
+  "val_unique_by_snapshot": 1017,
+  "validation_flights": 16896,
+  "validation_slots": 1092,
+  "validation_stops": 0
+ },
+ "cgroup_snapshot": {
+  "cgroup_cpu": 6395.639551,
+  "child": 0.0,
+  "cpu": 30.434763632,
+  "uptime": 3091.99,
+  "wall": 3091.990917586
+ },
+ "evaluate": {
+  "cgroup": 259.48803000000044,
+  "commit": [
+   "6e0be17900dd5afe1706668c034531dc71f67f80",
+   "6e0be17900dd5afe1706668c034531dc71f67f80",
+   "6e0be17900dd5afe1706668c034531dc71f67f80"
+  ],
+  "cpu": 204.04437539100002,
+  "wall": 66.11716442899979
+ },
+ "select": {
+  "cgroup": 357.2995729999993,
+  "commit": [
+   "98df70b3c41524ea185c5efb7d0dbaa14f0c246a",
+   "144feb8ac6135a308b55c5f3e832611106a5af36",
+   "a7955d60c6ec11d2ef1d66a90c1257ddc13236d3"
+  ],
+  "cpu": 356.628730509,
+  "wall": 93.66623311699959
+ },
+ "total_cpu_batches": 4419.579262134001,
+ "total_elapsed_batches": 1183.2664879859992,
+ "train": {
+  "cgroup": 3871.677581,
+  "commit": [
+   "09aed93a5bdbfb7e48c5263fd79ec9119f5928d5",
+   "15cf647350030712c3b16f92965f2646b948bf83",
+   "1530b2cb86566d3da31891ff90be16f46e07a35a"
+  ],
+  "cpu": 3858.9061562340003,
+  "wall": 1023.4830904399998
+ }
+}

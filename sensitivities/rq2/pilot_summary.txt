@@ -1,0 +1,18 @@
+Computed A PID 3 splits
+Computed B PID 3 splits
+Computed B LQI-F 3 splits
+Computed A LQI-F 3 splits
+Computed B all 3 splits
+Computed A all 3 splits
+Computed A ABS-S 3 splits
+Computed B ABS-S 3 splits
+Computed A ABS-M 3 splits
+Computed B ABS-M 3 splits
+Computed A SMC-S 3 splits
+Computed B SMC-S 3 splits
+Computed A SMC-M 3 splits
+Computed B SMC-M 3 splits
+
+real	0m19.507s
+user	1m1.596s
+sys	0m0.600s

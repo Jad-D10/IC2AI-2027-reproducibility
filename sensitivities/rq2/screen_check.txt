@@ -1,0 +1,18 @@
+C5-X archived validation winners. C7-B gain hashes verified against all 720 locks.
+C7 audit integer Schur versus candidate screen, strict rho < 1 at both delays.
+Absolute numerical verification tolerance 1e-10 plus 5e-10 for rounded bounds.
+Reference SHA256 aca8add2dfcb9ee34d69781b916fda09ec228f4f0565c3bf5ac3dbd36e5d61de
+Mismatch counts {'exact0': 0, 'exact8': 0, 'rho0': 0, 'rho8': 0, 'c7b': 0, 'counts': 0, 'bounds': 0}
+Max abs_audit0 2.4202861936828413e-14
+Max abs_audit8 5.551115123125783e-15
+Max abs_c7b0 5.021538740379583e-13
+Max absolute difference vs 144 printed bounds 4.987483759322231e-10
+Min abs(rho - 1) by delay 4.773684950665213e-07 5.259239745925015e-07
+stage train n outside0 outside8
+short PIS 120 0 52
+short RLS 120 0 27
+first PIS 120 0 102
+first RLS 120 0 93
+final PIS 120 0 106
+final RLS 120 0 95
+PASS 1440/1440 exact sign agreements.

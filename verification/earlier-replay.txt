@@ -1,0 +1,96 @@
+== allocation ==
+PASS: allocation-intervals
+PASS: allocation-support
+
+== constrained-pid ==
+PASS: constrained-pid
+PASS: case_deltas.csv, 26496 rows
+PASS: cases.csv, 14976 rows
+PASS: gates.csv, 4 rows
+PASS: metrics.csv, 2028 rows
+PASS: nominal.csv, 156 rows
+PASS: paired.csv, 3588 rows
+PASS: selections.csv, 84 rows
+PASS: stages.csv, 84 rows
+PASS: validation.csv, 1092 rows
+Archived-result analysis complete. No new trajectories or optimizer calls.
+
+== nonlinear ==
+PASS: nonlinear-unpack
+PASS: nonlinear-analysis
+PASS: by_split.csv, 2676 rows
+PASS: gap.csv, 144 rows
+PASS: optional_E.csv, 2 rows
+PASS: paired.csv, 3496 rows
+PASS: range.csv, 138 rows
+PASS: robustness.csv, 1520 rows
+PASS: screen.csv, 57 rows
+PASS: support.csv, 228 rows
+
+== structured-pid ==
+PASS: structured-pid
+PASS: arms.csv, 72 rows
+PASS: draws.csv, 2 rows
+PASS: pairs.csv, 48 rows
+PASS: splits.csv, 48 rows
+PASS: stops.csv, 4 rows
+PASS: support.csv, 12 rows
+Archived-result analysis complete. No new trajectories or optimizer calls.
+
+== nonlinear-three-way ==
+PASS: nonlinear-three-way
+PASS: attempts.csv, 324 rows
+PASS: audit.csv, 2 rows
+PASS: common.csv, 1728 rows
+PASS: estimates.csv, 4860 rows
+PASS: guards.csv, 54 rows
+PASS: support.csv, 18 rows
+
+== nonlinear-budget ==
+PASS: nonlinear-budget
+PASS: activity.csv, 72 rows
+PASS: estimates.csv, 1080 rows
+PASS: shift_pp.csv, 192 rows
+PASS: support.csv, 36 rows
+Archived-result analysis complete. No new trajectories or optimizer calls.
+
+== restricted-linear ==
+PASS: restricted-linear
+
+== lqi-budget ==
+PASS: lqi-budget
+PASS: arm_splits.csv, 252 rows
+PASS: comparisons.csv, 168 rows
+PASS: resources.csv, 252 rows
+PASS: split_effects.csv, 168 rows
+PASS: support.csv, 168 rows
+PASS: cap_diagnostics.csv, 756 rows
+PASS: training_improvements.csv, 4060 rows
+
+== pid-budget ==
+PASS: pid-budget
+PASS: arm_splits.csv, 312 rows
+PASS: comparisons.csv, 312 rows
+PASS: resources.csv, 81 rows
+PASS: split_effects.csv, 312 rows
+PASS: support.csv, 312 rows
+PASS: improvements.csv, 3075 rows
+PASS: quality.csv, 66 rows
+Archived-result analysis complete. No new trajectories or optimizer calls.
+
+Direct archival scale readback 26 rows
+Independently checked short primary
+Independently checked short repeat
+Independently checked first primary
+Independently checked first repeat
+Independently checked final primary
+Independently checked final repeat
+{'archive_scale': 26, 'scale_rows': 78, 'checked_interactions': 120, 'checked_selections': 720, 'checked_contrasts': 406, 'checked_primary_intervals': 18, 'checked_budget_intervals': 18, 'checked_arm_intervals': 270, 'stages': {'short': {'scores': 115920, 'validation': 28800, 'attempted': 414720, 'stopped': 1041}, 'first': {'scores': 864720, 'validation': 28800, 'attempted': 138240, 'stopped': 449}, 'final': {'scores': 864720, 'validation': 28800, 'attempted': 414720, 'stopped': 1344}}}
+
+Checked short primary
+Checked short repeat
+Checked first primary
+Checked first repeat
+Checked final primary
+Checked final repeat
+{'matching': 108, 'activity': 174, 'omission': 696, 'common_budget': 6}

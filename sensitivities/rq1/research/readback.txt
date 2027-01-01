@@ -1,0 +1,5 @@
+{"ABS_MS": {"attempts": 24576, "max_abs_difference_change_pp": 5.329070518200751e-15, "max_abs_difference_paired": 4.547473508864641e-13, "paired_rows": 256, "selected_roles": 128, "tt_minus_ee_rows": 64}, "EE_C8": {"archived_rows": 828, "max_abs_difference": 1.4210854715202004e-14, "pair_rule_panel_cells": 36, "unsupported_cells": 0}, "draws": 5000, "status": "pass"}
+
+real	0m5.926s
+user	0m5.620s
+sys	0m0.256s

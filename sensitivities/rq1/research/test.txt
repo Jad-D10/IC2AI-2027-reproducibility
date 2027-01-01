@@ -1,0 +1,18 @@
+2026-12-31T19:18:55.655722+00:00 frozen roles 514 unique pairs 507 baseline overlap 223
+2026-12-31T19:19:26.490366+00:00 T1 16 /96 8112 total physical calls
+2026-12-31T19:19:47.840044+00:00 T1 32 /96 16224 total physical calls
+2026-12-31T19:20:05.936139+00:00 T1 48 /96 24336 total physical calls
+2026-12-31T19:20:24.781445+00:00 T1 64 /96 32448 total physical calls
+2026-12-31T19:20:43.645866+00:00 T1 80 /96 40560 total physical calls
+2026-12-31T19:21:02.088065+00:00 T1 96 /96 48672 total physical calls
+2026-12-31T19:21:22.630199+00:00 T2 16 /96 56784 total physical calls
+2026-12-31T19:21:42.933673+00:00 T2 32 /96 64896 total physical calls
+2026-12-31T19:22:02.333954+00:00 T2 48 /96 73008 total physical calls
+2026-12-31T19:22:24.786517+00:00 T2 64 /96 81120 total physical calls
+2026-12-31T19:22:44.215728+00:00 T2 80 /96 89232 total physical calls
+2026-12-31T19:23:06.318209+00:00 T2 96 /96 97344 total physical calls
+2026-12-31T19:23:06.400964+00:00 assessment verified Counter({'decisions': 584064000, 'role_attempts': 98688, 'calls': 97344, 'exact_ee_records': 42816, 'worker_cpu_s': 934.0092346870002, 'stops': 0, 'role_stops': 0}) max KKT 3.5416114485542494e-14
+
+real	4m11.688s
+user	15m56.296s
+sys	0m2.845s

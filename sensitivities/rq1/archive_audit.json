@@ -1,0 +1,354 @@
+{
+  "c5_sha256sums": "d47c96bae88e47e3a4d785e8d8f216ef191067ab4a30bea565051551bd3c98e4",
+  "c8_sha256sums": "d2527da510e1dc83e4a22a0caf2d71a767fd10222cda7b99ed0f07fd040b3363",
+  "numpy": "2.3.5",
+  "method": "Archived losses and CMA proposal replay, no new simulation",
+  "historical_laws": {
+    "ABS-R": "ABS-K",
+    "SMC-R": "SMC-K-",
+    "SMC-Rc": "SMC-K+"
+  },
+  "seeds": [
+    17,
+    34,
+    51
+  ],
+  "starts": 420,
+  "proposals": 67620,
+  "validation": 6720,
+  "training_attempts": 270480,
+  "training_stops": 1581,
+  "validation_stops": 10,
+  "free_and_joint_locks_verified": 180,
+  "matched_ABS_MS_ids": [
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    16,
+    18,
+    20
+  ],
+  "matched_ABS_MS": {
+    "1": {
+      "free": [
+        "ABS-M/01/17",
+        "ABS-S/01/34"
+      ],
+      "joint": [
+        "ABS-M/01/17",
+        "ABS-S/01/34"
+      ],
+      "hits": 10,
+      "eligible": 3
+    },
+    "4": {
+      "free": [
+        "ABS-M/04/34",
+        "ABS-S/04/51"
+      ],
+      "joint": [
+        "ABS-M/04/34",
+        "ABS-S/04/51"
+      ],
+      "hits": 9,
+      "eligible": 1
+    },
+    "5": {
+      "free": [
+        "ABS-M/05/34",
+        "ABS-S/05/34"
+      ],
+      "joint": [
+        "ABS-M/05/34",
+        "ABS-S/05/17"
+      ],
+      "hits": 8,
+      "eligible": 1
+    },
+    "6": {
+      "free": [
+        "ABS-M/06/51",
+        "ABS-S/06/17"
+      ],
+      "joint": [
+        "ABS-M/06/51",
+        "ABS-S/06/34"
+      ],
+      "hits": 8,
+      "eligible": 1
+    },
+    "7": {
+      "free": [
+        "ABS-M/07/34",
+        "ABS-S/07/51"
+      ],
+      "joint": [
+        "ABS-M/07/34",
+        "ABS-S/07/51"
+      ],
+      "hits": 8,
+      "eligible": 4
+    },
+    "8": {
+      "free": [
+        "ABS-M/08/34",
+        "ABS-S/08/34"
+      ],
+      "joint": [
+        "ABS-M/08/34",
+        "ABS-S/08/51"
+      ],
+      "hits": 9,
+      "eligible": 1
+    },
+    "9": {
+      "free": [
+        "ABS-M/09/34",
+        "ABS-S/09/51"
+      ],
+      "joint": [
+        "ABS-M/09/34",
+        "ABS-S/09/34"
+      ],
+      "hits": 8,
+      "eligible": 2
+    },
+    "10": {
+      "free": [
+        "ABS-M/10/17",
+        "ABS-S/10/17"
+      ],
+      "joint": [
+        "ABS-M/10/17",
+        "ABS-S/10/17"
+      ],
+      "hits": 8,
+      "eligible": 2
+    },
+    "11": {
+      "free": [
+        "ABS-M/11/51",
+        "ABS-S/11/17"
+      ],
+      "joint": [
+        "ABS-M/11/51",
+        "ABS-S/11/17"
+      ],
+      "hits": 12,
+      "eligible": 2
+    },
+    "13": {
+      "free": [
+        "ABS-M/13/17",
+        "ABS-S/13/34"
+      ],
+      "joint": [
+        "ABS-M/13/34",
+        "ABS-S/13/34"
+      ],
+      "hits": 8,
+      "eligible": 3
+    },
+    "14": {
+      "free": [
+        "ABS-M/14/17",
+        "ABS-S/14/51"
+      ],
+      "joint": [
+        "ABS-M/14/17",
+        "ABS-S/14/51"
+      ],
+      "hits": 10,
+      "eligible": 3
+    },
+    "16": {
+      "free": [
+        "ABS-M/16/51",
+        "ABS-S/16/34"
+      ],
+      "joint": [
+        "ABS-M/16/51",
+        "ABS-S/16/34"
+      ],
+      "hits": 8,
+      "eligible": 3
+    },
+    "18": {
+      "free": [
+        "ABS-M/18/17",
+        "ABS-S/18/34"
+      ],
+      "joint": [
+        "ABS-M/18/34",
+        "ABS-S/18/17"
+      ],
+      "hits": 9,
+      "eligible": 1
+    },
+    "20": {
+      "free": [
+        "ABS-M/20/51",
+        "ABS-S/20/51"
+      ],
+      "joint": [
+        "ABS-M/20/51",
+        "ABS-S/20/34"
+      ],
+      "hits": 9,
+      "eligible": 4
+    }
+  },
+  "bootstrap": {
+    "draws": 5000,
+    "seed": 820261228,
+    "streams": [
+      "splits",
+      "T1",
+      "T2"
+    ]
+  },
+  "panels": {
+    "T1": {
+      "attempts": 1344,
+      "paired": 1344,
+      "hits": 918,
+      "first_stop": 0,
+      "base_stop": 0,
+      "both_stop": 0,
+      "metrics": {
+        "Jt": {
+          "point": -5.602165611049769,
+          "lo": -9.085226971613311,
+          "hi": -1.9238372225768083,
+          "fits": 14,
+          "undefined": 0
+        },
+        "Je": {
+          "point": -6.087708850272581,
+          "lo": -8.83774107787758,
+          "hi": -3.2449604173217814,
+          "fits": 14,
+          "undefined": 0
+        },
+        "z": {
+          "point": -6.376294138465346,
+          "lo": -13.436633376056136,
+          "hi": 1.3715542453117184,
+          "fits": 14,
+          "undefined": 0
+        },
+        "roll": {
+          "point": -6.133197760137134,
+          "lo": -11.501535701871884,
+          "hi": -0.9433679875599623,
+          "fits": 14,
+          "undefined": 0
+        },
+        "pitch": {
+          "point": -0.08287129284285627,
+          "lo": -7.260712876244398,
+          "hi": 8.244430757229164,
+          "fits": 14,
+          "undefined": 0
+        },
+        "yaw": {
+          "point": -10.134060199776606,
+          "lo": -15.19966282005373,
+          "hi": -4.6136760048830485,
+          "fits": 14,
+          "undefined": 0
+        },
+        "V": {
+          "point": 0.0909447773235755,
+          "lo": -1.3344410175292212,
+          "hi": 1.6555805053034542,
+          "fits": 14,
+          "undefined": 0
+        },
+        "X": {
+          "point": -0.6885770775866936,
+          "lo": -1.4824711753657074,
+          "hi": 0.07584857405699272,
+          "fits": 14,
+          "undefined": 0
+        }
+      },
+      "max_abs_difference_pp": 2.6645352591003757e-15
+    },
+    "T2": {
+      "attempts": 1344,
+      "paired": 1344,
+      "hits": 914,
+      "first_stop": 0,
+      "base_stop": 0,
+      "both_stop": 0,
+      "metrics": {
+        "Jt": {
+          "point": -5.6094440738521705,
+          "lo": -8.948945802539269,
+          "hi": -2.064908343351551,
+          "fits": 14,
+          "undefined": 0
+        },
+        "Je": {
+          "point": -6.195551770153526,
+          "lo": -8.856351936303842,
+          "hi": -3.3958819099094777,
+          "fits": 14,
+          "undefined": 0
+        },
+        "z": {
+          "point": -6.639508370074777,
+          "lo": -13.679910764987651,
+          "hi": 0.9403797918665637,
+          "fits": 14,
+          "undefined": 0
+        },
+        "roll": {
+          "point": -5.825429037951454,
+          "lo": -11.109620695049287,
+          "hi": -0.823955465302647,
+          "fits": 14,
+          "undefined": 0
+        },
+        "pitch": {
+          "point": 0.6206665525093772,
+          "lo": -7.093038453906423,
+          "hi": 9.281117767529128,
+          "fits": 14,
+          "undefined": 0
+        },
+        "yaw": {
+          "point": -10.928142290042995,
+          "lo": -15.642758493157473,
+          "hi": -5.621641134938677,
+          "fits": 14,
+          "undefined": 0
+        },
+        "V": {
+          "point": -0.4341708901152129,
+          "lo": -2.004251907336303,
+          "hi": 1.15766024143002,
+          "fits": 14,
+          "undefined": 0
+        },
+        "X": {
+          "point": -0.687916025216755,
+          "lo": -1.4455812851529148,
+          "hi": -0.013568954778128885,
+          "fits": 14,
+          "undefined": 0
+        }
+      },
+      "max_abs_difference_pp": 3.552713678800501e-15
+    }
+  }
+}

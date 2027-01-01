@@ -1,0 +1,2965 @@
+{
+  "eligibility": [
+    {
+      "distinct": 21,
+      "eligible": 21,
+      "eligible_cross": 0,
+      "eligible_distinct": 21,
+      "i": 0,
+      "role": "D",
+      "slots": 21
+    },
+    {
+      "distinct": 9,
+      "eligible": 9,
+      "eligible_cross": 0,
+      "eligible_distinct": 9,
+      "i": 0,
+      "role": "D60",
+      "slots": 9
+    },
+    {
+      "distinct": 15,
+      "eligible": 15,
+      "eligible_cross": 0,
+      "eligible_distinct": 15,
+      "i": 0,
+      "role": "D90",
+      "slots": 15
+    },
+    {
+      "distinct": 20,
+      "eligible": 21,
+      "eligible_cross": 17,
+      "eligible_distinct": 20,
+      "i": 0,
+      "role": "F",
+      "slots": 21
+    },
+    {
+      "distinct": 11,
+      "eligible": 12,
+      "eligible_cross": 8,
+      "eligible_distinct": 11,
+      "i": 0,
+      "role": "F60",
+      "slots": 12
+    },
+    {
+      "distinct": 14,
+      "eligible": 15,
+      "eligible_cross": 11,
+      "eligible_distinct": 14,
+      "i": 0,
+      "role": "F90",
+      "slots": 15
+    },
+    {
+      "distinct": 20,
+      "eligible": 21,
+      "eligible_cross": 17,
+      "eligible_distinct": 20,
+      "i": 0,
+      "role": "F4",
+      "slots": 21
+    },
+    {
+      "distinct": 32,
+      "eligible": 33,
+      "eligible_cross": 29,
+      "eligible_distinct": 32,
+      "i": 0,
+      "role": "F4all",
+      "slots": 33
+    },
+    {
+      "distinct": 21,
+      "eligible": 15,
+      "eligible_cross": 0,
+      "eligible_distinct": 15,
+      "i": 1,
+      "role": "D",
+      "slots": 21
+    },
+    {
+      "distinct": 12,
+      "eligible": 9,
+      "eligible_cross": 0,
+      "eligible_distinct": 9,
+      "i": 1,
+      "role": "D60",
+      "slots": 12
+    },
+    {
+      "distinct": 15,
+      "eligible": 11,
+      "eligible_cross": 0,
+      "eligible_distinct": 11,
+      "i": 1,
+      "role": "D90",
+      "slots": 15
+    },
+    {
+      "distinct": 21,
+      "eligible": 19,
+      "eligible_cross": 17,
+      "eligible_distinct": 19,
+      "i": 1,
+      "role": "F",
+      "slots": 21
+    },
+    {
+      "distinct": 12,
+      "eligible": 11,
+      "eligible_cross": 9,
+      "eligible_distinct": 11,
+      "i": 1,
+      "role": "F60",
+      "slots": 12
+    },
+    {
+      "distinct": 15,
+      "eligible": 14,
+      "eligible_cross": 12,
+      "eligible_distinct": 14,
+      "i": 1,
+      "role": "F90",
+      "slots": 15
+    },
+    {
+      "distinct": 21,
+      "eligible": 20,
+      "eligible_cross": 18,
+      "eligible_distinct": 20,
+      "i": 1,
+      "role": "F4",
+      "slots": 21
+    },
+    {
+      "distinct": 33,
+      "eligible": 30,
+      "eligible_cross": 28,
+      "eligible_distinct": 30,
+      "i": 1,
+      "role": "F4all",
+      "slots": 33
+    },
+    {
+      "distinct": 21,
+      "eligible": 21,
+      "eligible_cross": 0,
+      "eligible_distinct": 21,
+      "i": 2,
+      "role": "D",
+      "slots": 21
+    },
+    {
+      "distinct": 9,
+      "eligible": 9,
+      "eligible_cross": 0,
+      "eligible_distinct": 9,
+      "i": 2,
+      "role": "D60",
+      "slots": 9
+    },
+    {
+      "distinct": 15,
+      "eligible": 15,
+      "eligible_cross": 0,
+      "eligible_distinct": 15,
+      "i": 2,
+      "role": "D90",
+      "slots": 15
+    },
+    {
+      "distinct": 20,
+      "eligible": 21,
+      "eligible_cross": 17,
+      "eligible_distinct": 20,
+      "i": 2,
+      "role": "F",
+      "slots": 21
+    },
+    {
+      "distinct": 12,
+      "eligible": 12,
+      "eligible_cross": 9,
+      "eligible_distinct": 12,
+      "i": 2,
+      "role": "F60",
+      "slots": 12
+    },
+    {
+      "distinct": 15,
+      "eligible": 15,
+      "eligible_cross": 12,
+      "eligible_distinct": 15,
+      "i": 2,
+      "role": "F90",
+      "slots": 15
+    },
+    {
+      "distinct": 21,
+      "eligible": 21,
+      "eligible_cross": 18,
+      "eligible_distinct": 21,
+      "i": 2,
+      "role": "F4",
+      "slots": 21
+    },
+    {
+      "distinct": 32,
+      "eligible": 33,
+      "eligible_cross": 29,
+      "eligible_distinct": 32,
+      "i": 2,
+      "role": "F4all",
+      "slots": 33
+    },
+    {
+      "distinct": 21,
+      "eligible": 14,
+      "eligible_cross": 0,
+      "eligible_distinct": 14,
+      "i": 3,
+      "role": "D",
+      "slots": 21
+    },
+    {
+      "distinct": 12,
+      "eligible": 8,
+      "eligible_cross": 0,
+      "eligible_distinct": 8,
+      "i": 3,
+      "role": "D60",
+      "slots": 12
+    },
+    {
+      "distinct": 15,
+      "eligible": 10,
+      "eligible_cross": 0,
+      "eligible_distinct": 10,
+      "i": 3,
+      "role": "D90",
+      "slots": 15
+    },
+    {
+      "distinct": 21,
+      "eligible": 19,
+      "eligible_cross": 17,
+      "eligible_distinct": 19,
+      "i": 3,
+      "role": "F",
+      "slots": 21
+    },
+    {
+      "distinct": 12,
+      "eligible": 10,
+      "eligible_cross": 8,
+      "eligible_distinct": 10,
+      "i": 3,
+      "role": "F60",
+      "slots": 12
+    },
+    {
+      "distinct": 15,
+      "eligible": 13,
+      "eligible_cross": 11,
+      "eligible_distinct": 13,
+      "i": 3,
+      "role": "F90",
+      "slots": 15
+    },
+    {
+      "distinct": 21,
+      "eligible": 19,
+      "eligible_cross": 17,
+      "eligible_distinct": 19,
+      "i": 3,
+      "role": "F4",
+      "slots": 21
+    },
+    {
+      "distinct": 33,
+      "eligible": 31,
+      "eligible_cross": 29,
+      "eligible_distinct": 31,
+      "i": 3,
+      "role": "F4all",
+      "slots": 33
+    },
+    {
+      "distinct": 21,
+      "eligible": 21,
+      "eligible_cross": 0,
+      "eligible_distinct": 21,
+      "i": 4,
+      "role": "D",
+      "slots": 21
+    },
+    {
+      "distinct": 12,
+      "eligible": 12,
+      "eligible_cross": 0,
+      "eligible_distinct": 12,
+      "i": 4,
+      "role": "D60",
+      "slots": 12
+    },
+    {
+      "distinct": 15,
+      "eligible": 15,
+      "eligible_cross": 0,
+      "eligible_distinct": 15,
+      "i": 4,
+      "role": "D90",
+      "slots": 15
+    },
+    {
+      "distinct": 21,
+      "eligible": 21,
+      "eligible_cross": 18,
+      "eligible_distinct": 21,
+      "i": 4,
+      "role": "F",
+      "slots": 21
+    },
+    {
+      "distinct": 12,
+      "eligible": 12,
+      "eligible_cross": 9,
+      "eligible_distinct": 12,
+      "i": 4,
+      "role": "F60",
+      "slots": 12
+    },
+    {
+      "distinct": 15,
+      "eligible": 15,
+      "eligible_cross": 12,
+      "eligible_distinct": 15,
+      "i": 4,
+      "role": "F90",
+      "slots": 15
+    },
+    {
+      "distinct": 21,
+      "eligible": 21,
+      "eligible_cross": 18,
+      "eligible_distinct": 21,
+      "i": 4,
+      "role": "F4",
+      "slots": 21
+    },
+    {
+      "distinct": 33,
+      "eligible": 33,
+      "eligible_cross": 30,
+      "eligible_distinct": 33,
+      "i": 4,
+      "role": "F4all",
+      "slots": 33
+    },
+    {
+      "distinct": 21,
+      "eligible": 21,
+      "eligible_cross": 0,
+      "eligible_distinct": 21,
+      "i": 5,
+      "role": "D",
+      "slots": 21
+    },
+    {
+      "distinct": 12,
+      "eligible": 12,
+      "eligible_cross": 0,
+      "eligible_distinct": 12,
+      "i": 5,
+      "role": "D60",
+      "slots": 12
+    },
+    {
+      "distinct": 15,
+      "eligible": 15,
+      "eligible_cross": 0,
+      "eligible_distinct": 15,
+      "i": 5,
+      "role": "D90",
+      "slots": 15
+    },
+    {
+      "distinct": 18,
+      "eligible": 21,
+      "eligible_cross": 15,
+      "eligible_distinct": 18,
+      "i": 5,
+      "role": "F",
+      "slots": 21
+    },
+    {
+      "distinct": 11,
+      "eligible": 12,
+      "eligible_cross": 8,
+      "eligible_distinct": 11,
+      "i": 5,
+      "role": "F60",
+      "slots": 12
+    },
+    {
+      "distinct": 13,
+      "eligible": 15,
+      "eligible_cross": 10,
+      "eligible_distinct": 13,
+      "i": 5,
+      "role": "F90",
+      "slots": 15
+    },
+    {
+      "distinct": 19,
+      "eligible": 21,
+      "eligible_cross": 16,
+      "eligible_distinct": 19,
+      "i": 5,
+      "role": "F4",
+      "slots": 21
+    },
+    {
+      "distinct": 30,
+      "eligible": 33,
+      "eligible_cross": 27,
+      "eligible_distinct": 30,
+      "i": 5,
+      "role": "F4all",
+      "slots": 33
+    },
+    {
+      "distinct": 20,
+      "eligible": 19,
+      "eligible_cross": 0,
+      "eligible_distinct": 18,
+      "i": 6,
+      "role": "D",
+      "slots": 21
+    },
+    {
+      "distinct": 11,
+      "eligible": 11,
+      "eligible_cross": 0,
+      "eligible_distinct": 10,
+      "i": 6,
+      "role": "D60",
+      "slots": 12
+    },
+    {
+      "distinct": 14,
+      "eligible": 13,
+      "eligible_cross": 0,
+      "eligible_distinct": 12,
+      "i": 6,
+      "role": "D90",
+      "slots": 15
+    },
+    {
+      "distinct": 19,
+      "eligible": 21,
+      "eligible_cross": 16,
+      "eligible_distinct": 19,
+      "i": 6,
+      "role": "F",
+      "slots": 21
+    },
+    {
+      "distinct": 12,
+      "eligible": 12,
+      "eligible_cross": 9,
+      "eligible_distinct": 12,
+      "i": 6,
+      "role": "F60",
+      "slots": 12
+    },
+    {
+      "distinct": 14,
+      "eligible": 15,
+      "eligible_cross": 11,
+      "eligible_distinct": 14,
+      "i": 6,
+      "role": "F90",
+      "slots": 15
+    },
+    {
+      "distinct": 20,
+      "eligible": 21,
+      "eligible_cross": 17,
+      "eligible_distinct": 20,
+      "i": 6,
+      "role": "F4",
+      "slots": 21
+    },
+    {
+      "distinct": 31,
+      "eligible": 33,
+      "eligible_cross": 28,
+      "eligible_distinct": 31,
+      "i": 6,
+      "role": "F4all",
+      "slots": 33
+    },
+    {
+      "distinct": 21,
+      "eligible": 21,
+      "eligible_cross": 0,
+      "eligible_distinct": 21,
+      "i": 7,
+      "role": "D",
+      "slots": 21
+    },
+    {
+      "distinct": 12,
+      "eligible": 12,
+      "eligible_cross": 0,
+      "eligible_distinct": 12,
+      "i": 7,
+      "role": "D60",
+      "slots": 12
+    },
+    {
+      "distinct": 15,
+      "eligible": 15,
+      "eligible_cross": 0,
+      "eligible_distinct": 15,
+      "i": 7,
+      "role": "D90",
+      "slots": 15
+    },
+    {
+      "distinct": 21,
+      "eligible": 21,
+      "eligible_cross": 18,
+      "eligible_distinct": 21,
+      "i": 7,
+      "role": "F",
+      "slots": 21
+    },
+    {
+      "distinct": 12,
+      "eligible": 12,
+      "eligible_cross": 9,
+      "eligible_distinct": 12,
+      "i": 7,
+      "role": "F60",
+      "slots": 12
+    },
+    {
+      "distinct": 15,
+      "eligible": 15,
+      "eligible_cross": 12,
+      "eligible_distinct": 15,
+      "i": 7,
+      "role": "F90",
+      "slots": 15
+    },
+    {
+      "distinct": 21,
+      "eligible": 21,
+      "eligible_cross": 18,
+      "eligible_distinct": 21,
+      "i": 7,
+      "role": "F4",
+      "slots": 21
+    },
+    {
+      "distinct": 33,
+      "eligible": 33,
+      "eligible_cross": 30,
+      "eligible_distinct": 33,
+      "i": 7,
+      "role": "F4all",
+      "slots": 33
+    },
+    {
+      "distinct": 20,
+      "eligible": 14,
+      "eligible_cross": 0,
+      "eligible_distinct": 14,
+      "i": 8,
+      "role": "D",
+      "slots": 21
+    },
+    {
+      "distinct": 11,
+      "eligible": 5,
+      "eligible_cross": 0,
+      "eligible_distinct": 5,
+      "i": 8,
+      "role": "D60",
+      "slots": 12
+    },
+    {
+      "distinct": 14,
+      "eligible": 8,
+      "eligible_cross": 0,
+      "eligible_distinct": 8,
+      "i": 8,
+      "role": "D90",
+      "slots": 15
+    },
+    {
+      "distinct": 20,
+      "eligible": 14,
+      "eligible_cross": 13,
+      "eligible_distinct": 14,
+      "i": 8,
+      "role": "F",
+      "slots": 21
+    },
+    {
+      "distinct": 8,
+      "eligible": 2,
+      "eligible_cross": 1,
+      "eligible_distinct": 2,
+      "i": 8,
+      "role": "F60",
+      "slots": 9
+    },
+    {
+      "distinct": 14,
+      "eligible": 8,
+      "eligible_cross": 7,
+      "eligible_distinct": 8,
+      "i": 8,
+      "role": "F90",
+      "slots": 15
+    },
+    {
+      "distinct": 20,
+      "eligible": 14,
+      "eligible_cross": 13,
+      "eligible_distinct": 14,
+      "i": 8,
+      "role": "F4",
+      "slots": 21
+    },
+    {
+      "distinct": 32,
+      "eligible": 26,
+      "eligible_cross": 25,
+      "eligible_distinct": 26,
+      "i": 8,
+      "role": "F4all",
+      "slots": 33
+    },
+    {
+      "distinct": 21,
+      "eligible": 21,
+      "eligible_cross": 0,
+      "eligible_distinct": 21,
+      "i": 9,
+      "role": "D",
+      "slots": 21
+    },
+    {
+      "distinct": 12,
+      "eligible": 12,
+      "eligible_cross": 0,
+      "eligible_distinct": 12,
+      "i": 9,
+      "role": "D60",
+      "slots": 12
+    },
+    {
+      "distinct": 15,
+      "eligible": 15,
+      "eligible_cross": 0,
+      "eligible_distinct": 15,
+      "i": 9,
+      "role": "D90",
+      "slots": 15
+    },
+    {
+      "distinct": 20,
+      "eligible": 21,
+      "eligible_cross": 17,
+      "eligible_distinct": 20,
+      "i": 9,
+      "role": "F",
+      "slots": 21
+    },
+    {
+      "distinct": 12,
+      "eligible": 12,
+      "eligible_cross": 9,
+      "eligible_distinct": 12,
+      "i": 9,
+      "role": "F60",
+      "slots": 12
+    },
+    {
+      "distinct": 14,
+      "eligible": 15,
+      "eligible_cross": 11,
+      "eligible_distinct": 14,
+      "i": 9,
+      "role": "F90",
+      "slots": 15
+    },
+    {
+      "distinct": 0,
+      "eligible": 0,
+      "eligible_cross": 0,
+      "eligible_distinct": 0,
+      "i": 9,
+      "role": "F4",
+      "slots": 0
+    },
+    {
+      "distinct": 0,
+      "eligible": 0,
+      "eligible_cross": 0,
+      "eligible_distinct": 0,
+      "i": 9,
+      "role": "F4all",
+      "slots": 0
+    },
+    {
+      "distinct": 21,
+      "eligible": 21,
+      "eligible_cross": 0,
+      "eligible_distinct": 21,
+      "i": 10,
+      "role": "D",
+      "slots": 21
+    },
+    {
+      "distinct": 12,
+      "eligible": 12,
+      "eligible_cross": 0,
+      "eligible_distinct": 12,
+      "i": 10,
+      "role": "D60",
+      "slots": 12
+    },
+    {
+      "distinct": 15,
+      "eligible": 15,
+      "eligible_cross": 0,
+      "eligible_distinct": 15,
+      "i": 10,
+      "role": "D90",
+      "slots": 15
+    },
+    {
+      "distinct": 20,
+      "eligible": 21,
+      "eligible_cross": 17,
+      "eligible_distinct": 20,
+      "i": 10,
+      "role": "F",
+      "slots": 21
+    },
+    {
+      "distinct": 8,
+      "eligible": 9,
+      "eligible_cross": 5,
+      "eligible_distinct": 8,
+      "i": 10,
+      "role": "F60",
+      "slots": 9
+    },
+    {
+      "distinct": 11,
+      "eligible": 12,
+      "eligible_cross": 8,
+      "eligible_distinct": 11,
+      "i": 10,
+      "role": "F90",
+      "slots": 12
+    },
+    {
+      "distinct": 0,
+      "eligible": 0,
+      "eligible_cross": 0,
+      "eligible_distinct": 0,
+      "i": 10,
+      "role": "F4",
+      "slots": 0
+    },
+    {
+      "distinct": 0,
+      "eligible": 0,
+      "eligible_cross": 0,
+      "eligible_distinct": 0,
+      "i": 10,
+      "role": "F4all",
+      "slots": 0
+    },
+    {
+      "distinct": 21,
+      "eligible": 21,
+      "eligible_cross": 0,
+      "eligible_distinct": 21,
+      "i": 11,
+      "role": "D",
+      "slots": 21
+    },
+    {
+      "distinct": 12,
+      "eligible": 12,
+      "eligible_cross": 0,
+      "eligible_distinct": 12,
+      "i": 11,
+      "role": "D60",
+      "slots": 12
+    },
+    {
+      "distinct": 15,
+      "eligible": 15,
+      "eligible_cross": 0,
+      "eligible_distinct": 15,
+      "i": 11,
+      "role": "D90",
+      "slots": 15
+    },
+    {
+      "distinct": 20,
+      "eligible": 21,
+      "eligible_cross": 17,
+      "eligible_distinct": 20,
+      "i": 11,
+      "role": "F",
+      "slots": 21
+    },
+    {
+      "distinct": 8,
+      "eligible": 9,
+      "eligible_cross": 5,
+      "eligible_distinct": 8,
+      "i": 11,
+      "role": "F60",
+      "slots": 9
+    },
+    {
+      "distinct": 11,
+      "eligible": 12,
+      "eligible_cross": 8,
+      "eligible_distinct": 11,
+      "i": 11,
+      "role": "F90",
+      "slots": 12
+    },
+    {
+      "distinct": 0,
+      "eligible": 0,
+      "eligible_cross": 0,
+      "eligible_distinct": 0,
+      "i": 11,
+      "role": "F4",
+      "slots": 0
+    },
+    {
+      "distinct": 0,
+      "eligible": 0,
+      "eligible_cross": 0,
+      "eligible_distinct": 0,
+      "i": 11,
+      "role": "F4all",
+      "slots": 0
+    }
+  ],
+  "files": {
+    "evidence/0-D/offers.csv": "39c6dd75a4d47c62bcdadc3f8e48aa83a4a20dd00cc1f5d9577c79849805a454",
+    "evidence/0-D/phases.csv": "023126460f1093e66953e3dcb05d069cd3184357e32ab852df6754b1d744d93a",
+    "evidence/0-D/receipt.json": "051a23f51de4f077e75080f7a9893158dd7f60ac8940e33eeb6a875d76455df1",
+    "evidence/0-D/replay.csv": "a173064de4f60a1fb2b9aea84fe4aebc265a57ddee3eaf7c1eae2cb85f6b9848",
+    "evidence/0-D/summary.csv": "4f3251623524c8842744643cbbb2bb4531feec8c7f9144dfd7d85bf2e7ddc702",
+    "evidence/0-D/training.csv.gz": "32d7abfe83f1b1670f4d2413dddfb733655527aad7808ce7d9b068a6a92af801",
+    "evidence/0-D/validation.csv.gz": "ab6f3c124085c6a3d0d2df5258f3296088ee64022ad27986135765616a164794",
+    "evidence/1-D/offers.csv": "e76e7a9d17c5621ba7b20857269faf220c831653f7e31a0aef5ed97e0e16b0bb",
+    "evidence/1-D/phases.csv": "23c2fcd9bf2d0d4e45b64ad682cfc025373272122e12e098abc4d101020b3259",
+    "evidence/1-D/receipt.json": "96ed10c3a14fc8e5a671e16891b75a45eacf2cdbd046660779ace976d6bb065b",
+    "evidence/1-D/replay.csv": "e70933fa44e4c981c19b99e05445941b86423a68e8c7f87440bbce237ad457c6",
+    "evidence/1-D/summary.csv": "225567923a53653ac5304e98ec6ffc2270f3c11a6d8ad5fa027c84b7615cf342",
+    "evidence/1-D/training.csv.gz": "16c0ba65ba2dfb9c94706d074a97f6fef68575380503179856024c9f28d3f6ac",
+    "evidence/1-D/validation.csv.gz": "e9e7ace64623171d1271bed9b12ecb857b1d44567992315e5905653b04af0c4a",
+    "evidence/1-F/offers.csv": "32bec872b92a6e0721081615b8071b6730261debac082e40383c22d26807447d",
+    "evidence/1-F/phases.csv": "7ef957233744e73b5faab8d9bf7b71d1392cf5458439681aebd47efa46f3cd18",
+    "evidence/1-F/receipt.json": "580f4a4fc3a4a4dc1c6f5282c2f3f8d4d837e4a2eb5f93a50482eb6c33bb01a0",
+    "evidence/1-F/replay.csv": "384ddb3749f84f92b3db5f72b41f560bc6846ecbab8629462cd1e4fc1866f6a4",
+    "evidence/1-F/summary.csv": "fc98c1818b114712515d26340cbbaa23b61125c6831e2d5af288aef261e153cb",
+    "evidence/1-F/training.csv.gz": "84ad2eb7742f04b4d6b83785e43d778012fac840ae04e4e58336fc4307a54504",
+    "evidence/1-F/validation.csv.gz": "3cac24620092e0422f7b36f6a2519b2cea953be481252ea274f7c0804f197cfc",
+    "evidence/2-D/offers.csv": "4b40ca82aee6580f307d43e467771dd801a8e63116521de6df39999ffd932b87",
+    "evidence/2-D/phases.csv": "48f42eeee51a55254eefd2dbab25d521d860c14cf04d92e955ee1b01df8b4e98",
+    "evidence/2-D/receipt.json": "d2dc390e140bb8c1122ede23a5eb6883c71f095c67240e7eff51a7e393f20337",
+    "evidence/2-D/replay.csv": "354e3181aa857ff8b528eef1f832d38144116af7e9abf6ff695aefe152d640b1",
+    "evidence/2-D/summary.csv": "b7c910d3a2ea3f14830b764e76d506042d9522604d5d29e5954b584230e78502",
+    "evidence/2-D/training.csv.gz": "965433a7a6d8afda971d3d995554277b173ec2161aeb344c97dbd780414201bb",
+    "evidence/2-D/validation.csv.gz": "672ee37360fed1968d839db22c89457babbf31b847e341c1de48ca268000bc53",
+    "evidence/2-F/offers.csv": "a22d8ebbccdaf435b0cd5a61a343e4bdb928722804b6d70ddbc813915d839086",
+    "evidence/2-F/phases.csv": "d546cd211f17afe5de6117d082a76bde7fb713dfee85b08b64ed19b71bf60bde",
+    "evidence/2-F/receipt.json": "2c372229015606abc9ff07227948a30d48e75c06a9f13500b685a0b8b33d2dc9",
+    "evidence/2-F/replay.csv": "a1672da37768b57c07f26741aae4fee9acecf7a7043a4fde17d29d15d0f91562",
+    "evidence/2-F/summary.csv": "3a20b1dfeb78f39919b69b8dbb4c0c9f7b6d2113a1eaf27c84ca01245341465a",
+    "evidence/2-F/training.csv.gz": "683350e64d616497000a768a32eac01238ff7577da962597aae828de1b91497d",
+    "evidence/2-F/validation.csv.gz": "3b5c1a65f1c5288ccf13b331fe1629d3be7876037067421155b5357e0201ce66",
+    "evidence/3-D/offers.csv": "3ee6c237646c0e852e938f6a2bd58bd9206451af8481b1dce145149321881c45",
+    "evidence/3-D/phases.csv": "1a45a052cb695f878141a26677050dfc1bed787b71fef18b737106fb2a4a13e9",
+    "evidence/3-D/receipt.json": "8a163a59f2b0e375be1d332c061f988ec0a3452837dcfb9e83e71a7671f0a3bc",
+    "evidence/3-D/replay.csv": "048d9a767c304a99daaa224806eb2bec3e963c31ddc51527b8d76cc6371f4e47",
+    "evidence/3-D/summary.csv": "090669572c1b001dcd140657aa73ee37fb28568fa52ad4d305928e549c7a3af2",
+    "evidence/3-D/training.csv.gz": "3ef2a67e9312bb4171f90360f6393323db02298d52553abe9689c84eb0e4415a",
+    "evidence/3-D/validation.csv.gz": "594346489fbb9821a4d8afef02e0007490a64c498e7ba4b38a271beef3f5cc1c",
+    "evidence/3-F/offers.csv": "109eb2f98ab52322b5afa45f12866d781855d3940498c9608b97380aaec40916",
+    "evidence/3-F/phases.csv": "f6d93cd6a2d426a405b21474b2ae84861c94669c2e89abb1d16ec400b48bc4ee",
+    "evidence/3-F/receipt.json": "ebc2bf9294577944f38e9a85cf2df16083b15d348ce66496bfbbc57f57d688a6",
+    "evidence/3-F/replay.csv": "7293407ebc96465bbd47e1626508393705250e9ad1a79b37ee2a3927461f2c6d",
+    "evidence/3-F/summary.csv": "5c289cf3604dcceb51d86b4c361436b8f52af5fb6aad6937b083a695b48e72b3",
+    "evidence/3-F/training.csv.gz": "f473661a49aa26ea1e853554f17116a56017cb647d275d4fc0334c2a203c36f4",
+    "evidence/3-F/validation.csv.gz": "d0c3a5b14aed1369963fc3aea7788140b4df8a3a79544837e26127311b9a2c3a",
+    "evidence/4-F/offers.csv": "09fabd4affa8d005c77c5878ef41c05a19fc1de997dee9416901dfa2250a83c0",
+    "evidence/4-F/phases.csv": "c14b0324f53816c96c868cd95f28667e26831628192900a0dbe08bc0ca58d209",
+    "evidence/4-F/receipt.json": "25fcd0906326a78b052284e2911ce42def3efc2089498d164b5f91215a5531ce",
+    "evidence/4-F/summary.csv": "e4bdc0f4cb22d478b7cfc3bd2b7ad07a563dd12764d6b1eb28bc97bf020bfa6b",
+    "evidence/4-F/training.csv.gz": "8565f01061350ee33f6f3481d9bc52cb3672a188d9f52aaec9731bfac4ed12e9",
+    "evidence/4-F/validation.csv.gz": "fd75ad9e3e8ee04810ed73f669356bb08e0fc74dcef3d379db8c2c9b1141e573",
+    "evidence/5-F/offers.csv": "5a4f2c3cb0509f13b5a1179a8301c26845be50590511fca58d0be371eb03b528",
+    "evidence/5-F/phases.csv": "c913530b65c08d6ad333beacc54f6119a746efd3cbafc85de46b3ae9cee2c23a",
+    "evidence/5-F/receipt.json": "fcd6ebf65dfa56eb0d2de978be39fdcc9d0c140cdc3b22333a1b5cfdae117b57",
+    "evidence/5-F/summary.csv": "bce041094b53c30567c1f912909a854c87325869736d4fcce34984b9640278eb",
+    "evidence/5-F/training.csv.gz": "e51056df4ade116e7f5a239304d94da97e4f9d0be32b7ff33bf16a4b0cd2c46a",
+    "evidence/5-F/validation.csv.gz": "a394a7325dbfe4379280337a71ec7b70554c7e47d3e6d57db633827b98d54a3f",
+    "evidence/H_costs.csv": "722ed57538eddee9eb3ae43c21ea418275e19f50fcb754c8a64112aa8160654e",
+    "evidence/H_source.json": "a121b6f51f76ef3785fcf4a67f54ebb8f9c2559c5e6471ae9edabf86f3287632",
+    "evidence/decisions.csv": "704ba5935d1aca679a0c69699cbf3b010b9767a8e1868e218d1915d3f0aa73bb"
+  },
+  "inputs": "4c6af5a65f6e347dbadddc30359f58f6f99fb7b2d251c623c4ba21bc5c1bfb5f",
+  "pairs": [
+    {
+      "different": 351,
+      "distinct": 354,
+      "eligible": 373,
+      "first": "F",
+      "i": 0,
+      "reference": "D",
+      "slots": 441
+    },
+    {
+      "different": 349,
+      "distinct": 352,
+      "eligible": 371,
+      "first": "F4",
+      "i": 0,
+      "reference": "D",
+      "slots": 441
+    },
+    {
+      "different": 283,
+      "distinct": 285,
+      "eligible": 285,
+      "first": "F",
+      "i": 1,
+      "reference": "D",
+      "slots": 285
+    },
+    {
+      "different": 297,
+      "distinct": 299,
+      "eligible": 299,
+      "first": "F4",
+      "i": 1,
+      "reference": "D",
+      "slots": 300
+    },
+    {
+      "different": 355,
+      "distinct": 358,
+      "eligible": 378,
+      "first": "F",
+      "i": 2,
+      "reference": "D",
+      "slots": 441
+    },
+    {
+      "different": 372,
+      "distinct": 375,
+      "eligible": 375,
+      "first": "F4",
+      "i": 2,
+      "reference": "D",
+      "slots": 441
+    },
+    {
+      "different": 263,
+      "distinct": 265,
+      "eligible": 265,
+      "first": "F",
+      "i": 3,
+      "reference": "D",
+      "slots": 266
+    },
+    {
+      "different": 263,
+      "distinct": 265,
+      "eligible": 265,
+      "first": "F4",
+      "i": 3,
+      "reference": "D",
+      "slots": 266
+    },
+    {
+      "different": 374,
+      "distinct": 377,
+      "eligible": 377,
+      "first": "F",
+      "i": 4,
+      "reference": "D",
+      "slots": 441
+    },
+    {
+      "different": 348,
+      "distinct": 351,
+      "eligible": 351,
+      "first": "F4",
+      "i": 4,
+      "reference": "D",
+      "slots": 441
+    },
+    {
+      "different": 272,
+      "distinct": 275,
+      "eligible": 327,
+      "first": "F",
+      "i": 5,
+      "reference": "D",
+      "slots": 441
+    },
+    {
+      "different": 277,
+      "distinct": 280,
+      "eligible": 315,
+      "first": "F4",
+      "i": 5,
+      "reference": "D",
+      "slots": 441
+    },
+    {
+      "different": 328,
+      "distinct": 331,
+      "eligible": 385,
+      "first": "F",
+      "i": 6,
+      "reference": "D",
+      "slots": 399
+    },
+    {
+      "different": 281,
+      "distinct": 284,
+      "eligible": 318,
+      "first": "F4",
+      "i": 6,
+      "reference": "D",
+      "slots": 399
+    },
+    {
+      "different": 357,
+      "distinct": 360,
+      "eligible": 360,
+      "first": "F",
+      "i": 7,
+      "reference": "D",
+      "slots": 441
+    },
+    {
+      "different": 275,
+      "distinct": 278,
+      "eligible": 278,
+      "first": "F4",
+      "i": 7,
+      "reference": "D",
+      "slots": 441
+    },
+    {
+      "different": 195,
+      "distinct": 196,
+      "eligible": 196,
+      "first": "F",
+      "i": 8,
+      "reference": "D",
+      "slots": 196
+    },
+    {
+      "different": 176,
+      "distinct": 177,
+      "eligible": 177,
+      "first": "F4",
+      "i": 8,
+      "reference": "D",
+      "slots": 196
+    },
+    {
+      "different": 363,
+      "distinct": 366,
+      "eligible": 386,
+      "first": "F",
+      "i": 9,
+      "reference": "D",
+      "slots": 441
+    },
+    {
+      "different": 0,
+      "distinct": 0,
+      "eligible": 0,
+      "first": "F4",
+      "i": 9,
+      "reference": "D",
+      "slots": 0
+    },
+    {
+      "different": 378,
+      "distinct": 381,
+      "eligible": 401,
+      "first": "F",
+      "i": 10,
+      "reference": "D",
+      "slots": 441
+    },
+    {
+      "different": 0,
+      "distinct": 0,
+      "eligible": 0,
+      "first": "F4",
+      "i": 10,
+      "reference": "D",
+      "slots": 0
+    },
+    {
+      "different": 301,
+      "distinct": 304,
+      "eligible": 322,
+      "first": "F",
+      "i": 11,
+      "reference": "D",
+      "slots": 441
+    },
+    {
+      "different": 0,
+      "distinct": 0,
+      "eligible": 0,
+      "first": "F4",
+      "i": 11,
+      "reference": "D",
+      "slots": 0
+    }
+  ],
+  "selections": [
+    {
+      "cap": 1783.5502292577237,
+      "i": 0,
+      "role": "D",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "80db4f0080ba4abcbb6e743f37b7b891e42cc75953976b643d73aa801a669592",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1783.5502292577237,
+      "i": 0,
+      "role": "D60",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "80db4f0080ba4abcbb6e743f37b7b891e42cc75953976b643d73aa801a669592",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1783.5502292577237,
+      "i": 0,
+      "role": "D90",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "80db4f0080ba4abcbb6e743f37b7b891e42cc75953976b643d73aa801a669592",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1783.5502292577237,
+      "i": 0,
+      "role": "F",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "80db4f0080ba4abcbb6e743f37b7b891e42cc75953976b643d73aa801a669592",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1783.5502292577237,
+      "i": 0,
+      "role": "F60",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "80db4f0080ba4abcbb6e743f37b7b891e42cc75953976b643d73aa801a669592",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1783.5502292577237,
+      "i": 0,
+      "role": "F90",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "80db4f0080ba4abcbb6e743f37b7b891e42cc75953976b643d73aa801a669592",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1783.5502292577237,
+      "i": 0,
+      "role": "F4",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "80db4f0080ba4abcbb6e743f37b7b891e42cc75953976b643d73aa801a669592",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1783.5502292577237,
+      "i": 0,
+      "role": "F4all",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "80db4f0080ba4abcbb6e743f37b7b891e42cc75953976b643d73aa801a669592",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1783.5502292577237,
+      "i": 0,
+      "role": "F_joint",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "80db4f0080ba4abcbb6e743f37b7b891e42cc75953976b643d73aa801a669592",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1783.5502292577237,
+      "i": 0,
+      "role": "D_for_F",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "80db4f0080ba4abcbb6e743f37b7b891e42cc75953976b643d73aa801a669592",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1783.5502292577237,
+      "i": 0,
+      "role": "F4_joint",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "80db4f0080ba4abcbb6e743f37b7b891e42cc75953976b643d73aa801a669592",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1783.5502292577237,
+      "i": 0,
+      "role": "D_for_F4",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "80db4f0080ba4abcbb6e743f37b7b891e42cc75953976b643d73aa801a669592",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1764.1358734302426,
+      "i": 1,
+      "role": "D",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "f78b4992e1b26bb291eb771326cf8e318223bbcdc78aa3ea352ab203c533a729",
+        "slot": 3,
+        "stage": 3
+      }
+    },
+    {
+      "cap": 1764.1358734302426,
+      "i": 1,
+      "role": "D60",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "4c06ac51316b6013a7cd1827c43d923f6a06e1d6df94e960999c47582065d729",
+        "slot": 2,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1764.1358734302426,
+      "i": 1,
+      "role": "D90",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "ae69e66ca76a2342a0e9ff2d0b538ebc4ab03cc7bb741b5b77fcf2870aab1cfc",
+        "slot": 3,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1764.1358734302426,
+      "i": 1,
+      "role": "F",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "e8068aca4719aeb7c238663f02db70cfd74cd10611a48f527c241b2ee0b37a42",
+        "slot": 5,
+        "stage": 3
+      }
+    },
+    {
+      "cap": 1764.1358734302426,
+      "i": 1,
+      "role": "F60",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "467de973461715487dbe5458598dac109212efbdc9a1f91990672d1dc3e36de2",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1764.1358734302426,
+      "i": 1,
+      "role": "F90",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "467de973461715487dbe5458598dac109212efbdc9a1f91990672d1dc3e36de2",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1764.1358734302426,
+      "i": 1,
+      "role": "F4",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "467de973461715487dbe5458598dac109212efbdc9a1f91990672d1dc3e36de2",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1764.1358734302426,
+      "i": 1,
+      "role": "F4all",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "e8068aca4719aeb7c238663f02db70cfd74cd10611a48f527c241b2ee0b37a42",
+        "slot": 5,
+        "stage": 3
+      }
+    },
+    {
+      "cap": 1764.1358734302426,
+      "i": 1,
+      "role": "F_joint",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "e8068aca4719aeb7c238663f02db70cfd74cd10611a48f527c241b2ee0b37a42",
+        "slot": 5,
+        "stage": 3
+      }
+    },
+    {
+      "cap": 1764.1358734302426,
+      "i": 1,
+      "role": "D_for_F",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "f78b4992e1b26bb291eb771326cf8e318223bbcdc78aa3ea352ab203c533a729",
+        "slot": 3,
+        "stage": 3
+      }
+    },
+    {
+      "cap": 1764.1358734302426,
+      "i": 1,
+      "role": "F4_joint",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "467de973461715487dbe5458598dac109212efbdc9a1f91990672d1dc3e36de2",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1764.1358734302426,
+      "i": 1,
+      "role": "D_for_F4",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "f78b4992e1b26bb291eb771326cf8e318223bbcdc78aa3ea352ab203c533a729",
+        "slot": 3,
+        "stage": 3
+      }
+    },
+    {
+      "cap": 1737.456719123076,
+      "i": 2,
+      "role": "D",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "772fa804051db06a3270ffa73344b3d6e45bf17e3bcc39339a32f1b0d300f0fc",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1737.456719123076,
+      "i": 2,
+      "role": "D60",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "aff3949fa93ae42b375a8fa3048d7ca2069ed780897ab53137ed2c946a823435",
+        "slot": 5,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1737.456719123076,
+      "i": 2,
+      "role": "D90",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "772fa804051db06a3270ffa73344b3d6e45bf17e3bcc39339a32f1b0d300f0fc",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1737.456719123076,
+      "i": 2,
+      "role": "F",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "deea3cb573755cbe901e385240927c4a203b316706f59cdd20ba1d1199c8022e",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1737.456719123076,
+      "i": 2,
+      "role": "F60",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "deea3cb573755cbe901e385240927c4a203b316706f59cdd20ba1d1199c8022e",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1737.456719123076,
+      "i": 2,
+      "role": "F90",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "deea3cb573755cbe901e385240927c4a203b316706f59cdd20ba1d1199c8022e",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1737.456719123076,
+      "i": 2,
+      "role": "F4",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "377d5b5dd5ba21acf170ecc7ab185840fdc31fb93d9b46859a53d9108733abd7",
+        "slot": 5,
+        "stage": 5
+      }
+    },
+    {
+      "cap": 1737.456719123076,
+      "i": 2,
+      "role": "F4all",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "4443bb912c20f03d3ef8bef67b9f9fb4b3825ec799613d25a504f46d236eaf9e",
+        "slot": 5,
+        "stage": 4
+      }
+    },
+    {
+      "cap": 1737.456719123076,
+      "i": 2,
+      "role": "F_joint",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "deea3cb573755cbe901e385240927c4a203b316706f59cdd20ba1d1199c8022e",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1737.456719123076,
+      "i": 2,
+      "role": "D_for_F",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "772fa804051db06a3270ffa73344b3d6e45bf17e3bcc39339a32f1b0d300f0fc",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1737.456719123076,
+      "i": 2,
+      "role": "F4_joint",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "377d5b5dd5ba21acf170ecc7ab185840fdc31fb93d9b46859a53d9108733abd7",
+        "slot": 5,
+        "stage": 5
+      }
+    },
+    {
+      "cap": 1737.456719123076,
+      "i": 2,
+      "role": "D_for_F4",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "772fa804051db06a3270ffa73344b3d6e45bf17e3bcc39339a32f1b0d300f0fc",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1662.6341148558963,
+      "i": 3,
+      "role": "D",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1662.6341148558963,
+      "i": 3,
+      "role": "D60",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1662.6341148558963,
+      "i": 3,
+      "role": "D90",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1662.6341148558963,
+      "i": 3,
+      "role": "F",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1662.6341148558963,
+      "i": 3,
+      "role": "F60",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1662.6341148558963,
+      "i": 3,
+      "role": "F90",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1662.6341148558963,
+      "i": 3,
+      "role": "F4",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1662.6341148558963,
+      "i": 3,
+      "role": "F4all",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1662.6341148558963,
+      "i": 3,
+      "role": "F_joint",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1662.6341148558963,
+      "i": 3,
+      "role": "D_for_F",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1662.6341148558963,
+      "i": 3,
+      "role": "F4_joint",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1662.6341148558963,
+      "i": 3,
+      "role": "D_for_F4",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1736.3617790721569,
+      "i": 4,
+      "role": "D",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "a531f6a8b0178442bffac1e6b23aa86b8be059293b797010c26a8a9d4ec78ba7",
+        "slot": 5,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1736.3617790721569,
+      "i": 4,
+      "role": "D60",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "f50ae627b66826b7f12f81a70451337bd79c430e4366d38adf9619c0c2f612a7",
+        "slot": 5,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1736.3617790721569,
+      "i": 4,
+      "role": "D90",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "a531f6a8b0178442bffac1e6b23aa86b8be059293b797010c26a8a9d4ec78ba7",
+        "slot": 5,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1736.3617790721569,
+      "i": 4,
+      "role": "F",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "61e2f6b3849fa1047eed097360ab14b8b2233ac2ce8e906c33d50f4f5bdec948",
+        "slot": 5,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1736.3617790721569,
+      "i": 4,
+      "role": "F60",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "61e2f6b3849fa1047eed097360ab14b8b2233ac2ce8e906c33d50f4f5bdec948",
+        "slot": 5,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1736.3617790721569,
+      "i": 4,
+      "role": "F90",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "61e2f6b3849fa1047eed097360ab14b8b2233ac2ce8e906c33d50f4f5bdec948",
+        "slot": 5,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1736.3617790721569,
+      "i": 4,
+      "role": "F4",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "61e2f6b3849fa1047eed097360ab14b8b2233ac2ce8e906c33d50f4f5bdec948",
+        "slot": 5,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1736.3617790721569,
+      "i": 4,
+      "role": "F4all",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "61e2f6b3849fa1047eed097360ab14b8b2233ac2ce8e906c33d50f4f5bdec948",
+        "slot": 5,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1736.3617790721569,
+      "i": 4,
+      "role": "F_joint",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "61e2f6b3849fa1047eed097360ab14b8b2233ac2ce8e906c33d50f4f5bdec948",
+        "slot": 5,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1736.3617790721569,
+      "i": 4,
+      "role": "D_for_F",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "a531f6a8b0178442bffac1e6b23aa86b8be059293b797010c26a8a9d4ec78ba7",
+        "slot": 5,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1736.3617790721569,
+      "i": 4,
+      "role": "F4_joint",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "61e2f6b3849fa1047eed097360ab14b8b2233ac2ce8e906c33d50f4f5bdec948",
+        "slot": 5,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1736.3617790721569,
+      "i": 4,
+      "role": "D_for_F4",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "a531f6a8b0178442bffac1e6b23aa86b8be059293b797010c26a8a9d4ec78ba7",
+        "slot": 5,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1759.6752737194424,
+      "i": 5,
+      "role": "D",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "43c6f0d90cba9d57fc38bc390d9b07cca491c8d0269a0dcaacee7a96d21a023f",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1759.6752737194424,
+      "i": 5,
+      "role": "D60",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "43c6f0d90cba9d57fc38bc390d9b07cca491c8d0269a0dcaacee7a96d21a023f",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1759.6752737194424,
+      "i": 5,
+      "role": "D90",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "43c6f0d90cba9d57fc38bc390d9b07cca491c8d0269a0dcaacee7a96d21a023f",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1759.6752737194424,
+      "i": 5,
+      "role": "F",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "9c14ef25085c2f217b77d4fa7c684283e0e9158321e09b717842be3a39f905fe",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1759.6752737194424,
+      "i": 5,
+      "role": "F60",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "9c14ef25085c2f217b77d4fa7c684283e0e9158321e09b717842be3a39f905fe",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1759.6752737194424,
+      "i": 5,
+      "role": "F90",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "9c14ef25085c2f217b77d4fa7c684283e0e9158321e09b717842be3a39f905fe",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1759.6752737194424,
+      "i": 5,
+      "role": "F4",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "9c14ef25085c2f217b77d4fa7c684283e0e9158321e09b717842be3a39f905fe",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1759.6752737194424,
+      "i": 5,
+      "role": "F4all",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "9c14ef25085c2f217b77d4fa7c684283e0e9158321e09b717842be3a39f905fe",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1759.6752737194424,
+      "i": 5,
+      "role": "F_joint",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "9c14ef25085c2f217b77d4fa7c684283e0e9158321e09b717842be3a39f905fe",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1759.6752737194424,
+      "i": 5,
+      "role": "D_for_F",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "43c6f0d90cba9d57fc38bc390d9b07cca491c8d0269a0dcaacee7a96d21a023f",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1759.6752737194424,
+      "i": 5,
+      "role": "F4_joint",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "9c14ef25085c2f217b77d4fa7c684283e0e9158321e09b717842be3a39f905fe",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1759.6752737194424,
+      "i": 5,
+      "role": "D_for_F4",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "43c6f0d90cba9d57fc38bc390d9b07cca491c8d0269a0dcaacee7a96d21a023f",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1736.4271943410954,
+      "i": 6,
+      "role": "D",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1736.4271943410954,
+      "i": 6,
+      "role": "D60",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1736.4271943410954,
+      "i": 6,
+      "role": "D90",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1736.4271943410954,
+      "i": 6,
+      "role": "F",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1736.4271943410954,
+      "i": 6,
+      "role": "F60",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1736.4271943410954,
+      "i": 6,
+      "role": "F90",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1736.4271943410954,
+      "i": 6,
+      "role": "F4",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1736.4271943410954,
+      "i": 6,
+      "role": "F4all",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1736.4271943410954,
+      "i": 6,
+      "role": "F_joint",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1736.4271943410954,
+      "i": 6,
+      "role": "D_for_F",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1736.4271943410954,
+      "i": 6,
+      "role": "F4_joint",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1736.4271943410954,
+      "i": 6,
+      "role": "D_for_F4",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "df5f5b1e135c9f370a1772cd2163d3702426f925ca992ef5ea7b70680a473c6b",
+        "slot": 0,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1643.1154553209296,
+      "i": 7,
+      "role": "D",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "4cc9215e7a7273d2c76ed30c0082b0eab55107122355000fda32b4d08bc73487",
+        "slot": 2,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1643.1154553209296,
+      "i": 7,
+      "role": "D60",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "4cc9215e7a7273d2c76ed30c0082b0eab55107122355000fda32b4d08bc73487",
+        "slot": 2,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1643.1154553209296,
+      "i": 7,
+      "role": "D90",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "4cc9215e7a7273d2c76ed30c0082b0eab55107122355000fda32b4d08bc73487",
+        "slot": 2,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1643.1154553209296,
+      "i": 7,
+      "role": "F",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "02805c098d0252d5921044ce978eb3f93bb8e9ad3868fbe256823625fe9a57d8",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1643.1154553209296,
+      "i": 7,
+      "role": "F60",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "02805c098d0252d5921044ce978eb3f93bb8e9ad3868fbe256823625fe9a57d8",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1643.1154553209296,
+      "i": 7,
+      "role": "F90",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "02805c098d0252d5921044ce978eb3f93bb8e9ad3868fbe256823625fe9a57d8",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1643.1154553209296,
+      "i": 7,
+      "role": "F4",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "02805c098d0252d5921044ce978eb3f93bb8e9ad3868fbe256823625fe9a57d8",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1643.1154553209296,
+      "i": 7,
+      "role": "F4all",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "02805c098d0252d5921044ce978eb3f93bb8e9ad3868fbe256823625fe9a57d8",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1643.1154553209296,
+      "i": 7,
+      "role": "F_joint",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "02805c098d0252d5921044ce978eb3f93bb8e9ad3868fbe256823625fe9a57d8",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1643.1154553209296,
+      "i": 7,
+      "role": "D_for_F",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "4cc9215e7a7273d2c76ed30c0082b0eab55107122355000fda32b4d08bc73487",
+        "slot": 2,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1643.1154553209296,
+      "i": 7,
+      "role": "F4_joint",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "02805c098d0252d5921044ce978eb3f93bb8e9ad3868fbe256823625fe9a57d8",
+        "slot": 1,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1643.1154553209296,
+      "i": 7,
+      "role": "D_for_F4",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "4cc9215e7a7273d2c76ed30c0082b0eab55107122355000fda32b4d08bc73487",
+        "slot": 2,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1741.6323800493394,
+      "i": 8,
+      "role": "D",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "62e22292df326a25a9d9c8a9bdd1b7d1830ced1bfc406c852632fd7f9c189421",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1741.6323800493394,
+      "i": 8,
+      "role": "D60",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "62e22292df326a25a9d9c8a9bdd1b7d1830ced1bfc406c852632fd7f9c189421",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1741.6323800493394,
+      "i": 8,
+      "role": "D90",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "62e22292df326a25a9d9c8a9bdd1b7d1830ced1bfc406c852632fd7f9c189421",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1741.6323800493394,
+      "i": 8,
+      "role": "F",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "b9b447528f822d6a76e7ae2798903c3d0b9ba4e9a67d7d4c2a06e7690ba3edfa",
+        "slot": 4,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1741.6323800493394,
+      "i": 8,
+      "role": "F60",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "b9b447528f822d6a76e7ae2798903c3d0b9ba4e9a67d7d4c2a06e7690ba3edfa",
+        "slot": 4,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1741.6323800493394,
+      "i": 8,
+      "role": "F90",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "b9b447528f822d6a76e7ae2798903c3d0b9ba4e9a67d7d4c2a06e7690ba3edfa",
+        "slot": 4,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1741.6323800493394,
+      "i": 8,
+      "role": "F4",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "b9b447528f822d6a76e7ae2798903c3d0b9ba4e9a67d7d4c2a06e7690ba3edfa",
+        "slot": 4,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1741.6323800493394,
+      "i": 8,
+      "role": "F4all",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "b9b447528f822d6a76e7ae2798903c3d0b9ba4e9a67d7d4c2a06e7690ba3edfa",
+        "slot": 4,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1741.6323800493394,
+      "i": 8,
+      "role": "F_joint",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "b9b447528f822d6a76e7ae2798903c3d0b9ba4e9a67d7d4c2a06e7690ba3edfa",
+        "slot": 4,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1741.6323800493394,
+      "i": 8,
+      "role": "D_for_F",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "62e22292df326a25a9d9c8a9bdd1b7d1830ced1bfc406c852632fd7f9c189421",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1741.6323800493394,
+      "i": 8,
+      "role": "F4_joint",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "b9b447528f822d6a76e7ae2798903c3d0b9ba4e9a67d7d4c2a06e7690ba3edfa",
+        "slot": 4,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1741.6323800493394,
+      "i": 8,
+      "role": "D_for_F4",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "62e22292df326a25a9d9c8a9bdd1b7d1830ced1bfc406c852632fd7f9c189421",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1769.1379190427017,
+      "i": 9,
+      "role": "D",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "1083a0371fc1191df7ff1c455e8971aa1e223f53d48067c5091a2ff8263dda5d",
+        "slot": 5,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1769.1379190427017,
+      "i": 9,
+      "role": "D60",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "1083a0371fc1191df7ff1c455e8971aa1e223f53d48067c5091a2ff8263dda5d",
+        "slot": 5,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1769.1379190427017,
+      "i": 9,
+      "role": "D90",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "1083a0371fc1191df7ff1c455e8971aa1e223f53d48067c5091a2ff8263dda5d",
+        "slot": 5,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1769.1379190427017,
+      "i": 9,
+      "role": "F",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "473168e776d63058988a64e3bc50c964d7c0869c09f45e758f36dc4707b56c0d",
+        "slot": 2,
+        "stage": 3
+      }
+    },
+    {
+      "cap": 1769.1379190427017,
+      "i": 9,
+      "role": "F60",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "bf36fb227ab322dc4a23acdb61a2428d29da5fb2aa7f374d030c2a55f34c588a",
+        "slot": 5,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1769.1379190427017,
+      "i": 9,
+      "role": "F90",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "bf36fb227ab322dc4a23acdb61a2428d29da5fb2aa7f374d030c2a55f34c588a",
+        "slot": 5,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1769.1379190427017,
+      "i": 9,
+      "role": "F4",
+      "winner": null
+    },
+    {
+      "cap": 1769.1379190427017,
+      "i": 9,
+      "role": "F4all",
+      "winner": null
+    },
+    {
+      "cap": 1769.1379190427017,
+      "i": 9,
+      "role": "F_joint",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "473168e776d63058988a64e3bc50c964d7c0869c09f45e758f36dc4707b56c0d",
+        "slot": 2,
+        "stage": 3
+      }
+    },
+    {
+      "cap": 1769.1379190427017,
+      "i": 9,
+      "role": "D_for_F",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "1083a0371fc1191df7ff1c455e8971aa1e223f53d48067c5091a2ff8263dda5d",
+        "slot": 5,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1769.1379190427017,
+      "i": 9,
+      "role": "F4_joint",
+      "winner": null
+    },
+    {
+      "cap": 1769.1379190427017,
+      "i": 9,
+      "role": "D_for_F4",
+      "winner": null
+    },
+    {
+      "cap": 1706.7518850919434,
+      "i": 10,
+      "role": "D",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "44a01ca495f680a1029124267b5db94f383149fc818bd86b542126da48bcf59a",
+        "slot": 5,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1706.7518850919434,
+      "i": 10,
+      "role": "D60",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "a72b3fb2896c9ba947c88a40f7f919dfdb7c01cdbad26b77ea9b833af9f4593f",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1706.7518850919434,
+      "i": 10,
+      "role": "D90",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "44a01ca495f680a1029124267b5db94f383149fc818bd86b542126da48bcf59a",
+        "slot": 5,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1706.7518850919434,
+      "i": 10,
+      "role": "F",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "50148ba09298943fb34dd59e4da16692383b5a62b9c90f15cd0153abe9039599",
+        "slot": 5,
+        "stage": 3
+      }
+    },
+    {
+      "cap": 1706.7518850919434,
+      "i": 10,
+      "role": "F60",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "7b5bdcb2774844a73c09fcd461d46d2c5c1aaa31b7c93738a650e4e391429a1f",
+        "slot": 2,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1706.7518850919434,
+      "i": 10,
+      "role": "F90",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "400b7ef3b6afe4cf7ce296dc13b384ca27a44ec0d67cdded5ef814cad64a3ea6",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1706.7518850919434,
+      "i": 10,
+      "role": "F4",
+      "winner": null
+    },
+    {
+      "cap": 1706.7518850919434,
+      "i": 10,
+      "role": "F4all",
+      "winner": null
+    },
+    {
+      "cap": 1706.7518850919434,
+      "i": 10,
+      "role": "F_joint",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "50148ba09298943fb34dd59e4da16692383b5a62b9c90f15cd0153abe9039599",
+        "slot": 5,
+        "stage": 3
+      }
+    },
+    {
+      "cap": 1706.7518850919434,
+      "i": 10,
+      "role": "D_for_F",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "44a01ca495f680a1029124267b5db94f383149fc818bd86b542126da48bcf59a",
+        "slot": 5,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1706.7518850919434,
+      "i": 10,
+      "role": "F4_joint",
+      "winner": null
+    },
+    {
+      "cap": 1706.7518850919434,
+      "i": 10,
+      "role": "D_for_F4",
+      "winner": null
+    },
+    {
+      "cap": 1680.448070411373,
+      "i": 11,
+      "role": "D",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "d70b3e61a3f88fd097f992ca511c49ff4d833b7eaadbc6d92ba1c8cf2762f6be",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1680.448070411373,
+      "i": 11,
+      "role": "D60",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "d70b3e61a3f88fd097f992ca511c49ff4d833b7eaadbc6d92ba1c8cf2762f6be",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1680.448070411373,
+      "i": 11,
+      "role": "D90",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "d70b3e61a3f88fd097f992ca511c49ff4d833b7eaadbc6d92ba1c8cf2762f6be",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1680.448070411373,
+      "i": 11,
+      "role": "F",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "e73e5e187be585b428f2f669af2be50da7ae00b2f6898b730bf2a981376fc89b",
+        "slot": 2,
+        "stage": 3
+      }
+    },
+    {
+      "cap": 1680.448070411373,
+      "i": 11,
+      "role": "F60",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "05aa8417773efdaf9337cae0f9ab7ce0dd2608c6f84220176dbd49ab210fe177",
+        "slot": 2,
+        "stage": 0
+      }
+    },
+    {
+      "cap": 1680.448070411373,
+      "i": 11,
+      "role": "F90",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "c63bd2285270f001f69efc8a593898e55e59efe56155aa8ca3fc0dd1e58121cc",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1680.448070411373,
+      "i": 11,
+      "role": "F4",
+      "winner": null
+    },
+    {
+      "cap": 1680.448070411373,
+      "i": 11,
+      "role": "F4all",
+      "winner": null
+    },
+    {
+      "cap": 1680.448070411373,
+      "i": 11,
+      "role": "F_joint",
+      "winner": {
+        "active": 12,
+        "arm": "F",
+        "key": "e73e5e187be585b428f2f669af2be50da7ae00b2f6898b730bf2a981376fc89b",
+        "slot": 2,
+        "stage": 3
+      }
+    },
+    {
+      "cap": 1680.448070411373,
+      "i": 11,
+      "role": "D_for_F",
+      "winner": {
+        "active": 0,
+        "arm": "D",
+        "key": "d70b3e61a3f88fd097f992ca511c49ff4d833b7eaadbc6d92ba1c8cf2762f6be",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1680.448070411373,
+      "i": 11,
+      "role": "F4_joint",
+      "winner": null
+    },
+    {
+      "cap": 1680.448070411373,
+      "i": 11,
+      "role": "D_for_F4",
+      "winner": null
+    },
+    {
+      "cap": 1783.5502292577237,
+      "i": 0,
+      "role": "H",
+      "winner": {
+        "active": 0,
+        "arm": "H",
+        "key": "76006dbf383425939d757359e9204dbff91de5a424c2aaf469069b41fb65698c",
+        "slot": 5,
+        "stage": 3
+      }
+    },
+    {
+      "cap": 1764.1358734302426,
+      "i": 1,
+      "role": "H",
+      "winner": {
+        "active": 0,
+        "arm": "H",
+        "key": "8e7f3c428e102a22ef57333af9eedc63098e9baa5b8926d3f46883a834b86004",
+        "slot": 3,
+        "stage": 3
+      }
+    },
+    {
+      "cap": 1737.456719123076,
+      "i": 2,
+      "role": "H",
+      "winner": {
+        "active": 0,
+        "arm": "H",
+        "key": "478ebc21827ebf1e4758f7a83c31be809fbba8cc8db2a8c56c35b05a75c4ce80",
+        "slot": 3,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1662.6341148558963,
+      "i": 3,
+      "role": "H",
+      "winner": {
+        "active": 0,
+        "arm": "H",
+        "key": "8305f66c35ba0fd36d71e8ce3a1aea66d43846d6ec669f29ea784aebc0279471",
+        "slot": 0,
+        "stage": 3
+      }
+    },
+    {
+      "cap": 1736.3617790721569,
+      "i": 4,
+      "role": "H",
+      "winner": {
+        "active": 0,
+        "arm": "H",
+        "key": "0ce75da4a00521597ceb4f9bca7bbc16756a5f9dedc6030712cb0222ad0867d7",
+        "slot": 3,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1759.6752737194424,
+      "i": 5,
+      "role": "H",
+      "winner": {
+        "active": 0,
+        "arm": "H",
+        "key": "c697e93246209b009e187df5ae221f6ff8f9c560f19fef4bf580bdddca6116c9",
+        "slot": 2,
+        "stage": 3
+      }
+    },
+    {
+      "cap": 1736.4271943410954,
+      "i": 6,
+      "role": "H",
+      "winner": {
+        "active": 0,
+        "arm": "H",
+        "key": "588b9e1a18abe6732c7918a2518f5fe5a7b65288a5fc7eb08b287cdaa07b7468",
+        "slot": 3,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1643.1154553209296,
+      "i": 7,
+      "role": "H",
+      "winner": {
+        "active": 0,
+        "arm": "H",
+        "key": "61c4c5f30abca5995aa11e589c5c72367b3b167987c6af7a44564c6c0d88d271",
+        "slot": 2,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1741.6323800493394,
+      "i": 8,
+      "role": "H",
+      "winner": {
+        "active": 0,
+        "arm": "H",
+        "key": "0937c3ff847420219e052b18ab093a04993120732c4a59bbe12d0deaebd2fb4f",
+        "slot": 0,
+        "stage": 1
+      }
+    },
+    {
+      "cap": 1769.1379190427017,
+      "i": 9,
+      "role": "H",
+      "winner": {
+        "active": 0,
+        "arm": "H",
+        "key": "d9e9de2e07f04d73aa05b3cf52f053eaea520c0b2038dcf48ad5b3fbe8924e4d",
+        "slot": 5,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1706.7518850919434,
+      "i": 10,
+      "role": "H",
+      "winner": {
+        "active": 0,
+        "arm": "H",
+        "key": "18ab7681b2125b717e351b021079307ba486d17d9c4ba2be71b1b53b2d7df3ca",
+        "slot": 0,
+        "stage": 2
+      }
+    },
+    {
+      "cap": 1680.448070411373,
+      "i": 11,
+      "role": "H",
+      "winner": {
+        "active": 0,
+        "arm": "H",
+        "key": "86612256e6480784f3613bfdb41dd63b478e21ca7ac68c739554d0955f8fdcb8",
+        "slot": 0,
+        "stage": 3
+      }
+    }
+  ],
+  "sources": {
+    "ADDENDUM.md": "b48f379340f47d460c4948e6c7dff9768bd8ae3dbce6048d5fe8c16bc6cb8be3",
+    "RESOURCE_NOTE.md": "702b372dca40f5cdcd4995dbee7c16dc012811b82951e49f77cd84d4be29f6b9",
+    "analyze.py": "ca34026180f5139db28dc9f793c00189e6343a7dd7201ce8924108ce9581822b",
+    "assess.py": "c6f1327981852d3ba8ac0da0cfa1943b7f0f5d2d4676ce9e2e0679ac28b6be3d",
+    "checks.py": "12de6e019b502ad2813f346f157bf9631369053eecf7191ef248ed9fa1dcadba",
+    "lock.py": "b3cbb3c75faaf5989d5023f972d66003c5cbfcf60cfe901ce83e3f3869c624e8",
+    "partial.py": "9f5249fc691d7fa95c57d89c13ca5e31478bacacc0828a4ac2c5a9c7b34d9cad",
+    "reference.py": "071d93f2d7c95397233466f43633c4d415309202361a22c4b53242f33100c121"
+  }
+}

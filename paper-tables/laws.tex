@@ -1,0 +1,34 @@
+\input{centers.tex}
+\begin{table*}[!t]
+\caption{Feedback laws, search dimensions and rounded starting values. Four-entry blocks follow altitude, roll, pitch and yaw.}\label{laws}
+\setup\renewcommand{\arraystretch}{1.14}
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}lllc@{}}
+\toprule
+Law & Output $\nu_i$ or moment $M=[\nu_\phi\ \nu_\theta\ \nu_\psi]^\top$ & Feedback structure & Count\\
+\midrule
+PID & $I_{0i}(\ddot q_{d,i}+g_i)+k_i\dot q_{d,i}+K_{I,i}\chi_i+K_{P,i}e_i+K_{D,i}v_i$ & Same axis & 12\\
+D / F & Same feedforward, plus $G[\chi^\top\ e^\top\ v^\top]^\top$ with $G\in\mathbb R^{4\times12}$ fitted directly & Diagonal / full blocks & 12 / 48\\
+CD / CF & Same form, $G$ from a hover Riccati equation (CF uses the LQI-F cost map) & Diagonal / full costs & 12 / 87\\
+H & Same form, $G$ from four scalar structured $H_\infty$ designs & Diagonal blocks & 8\\
+ABS-S & $e_i+c_is_i+\hat I_i(a_i+g_i)+\hat k_i y_{v,i}$ & No cross-axis terms & 12\\
+ABS-M & $M=W^{-\top}e_\eta+CW s_\eta+\hat J a_\Omega+\Omega\times\hat J\Omega+\hat k_a\Omega$, with $a_\Omega=Wa_\eta+\dot W b_\eta$ & $W$, $\dot W$, gyroscopic term, shared estimates & 13\\
+ABS-K & $e_i+c_i s_i+\hat I_i(a_i+g_i)+\hat k_i y_{v,i}-\hat d_i n_i$ & Rate products $n_i$ & 12\\
+SMC-S & $I_{0i}(a_i+\Delta_i+g_i)+k_i y_{v,i}$, with $\Delta_i=\beta_i\clip_{[-1,1]}(s_i/\delta_i)$ & No cross-axis terms & 12\\
+SMC-M & $M=J_0[W(a_\eta+\Delta_\eta)+\dot W y_{v,\eta}]+\Omega\times J_0\Omega+k_a\Omega$, with $\Delta=\rho\,s/(1+\|Ss\|)$ & $W$, $\dot W$, gyroscopic term, shared switch & 9\\
+SMC-K$^\mp$ & $J_{0i}(a_i+\Delta_i)\mp k_a y_{v,i}-d_{0i}n_i$ for the angles, SMC-S for altitude & Rate products $n_i$ & 12\\
+\bottomrule
+\end{tabular*}\par\smallskip
+$I_i$ denotes mass or principal inertia, $k_i$ damping and $g_i$ gravity $g$ vertically or zero otherwise. Subscript 0 denotes nominal values and $\eta$ the angular block. Hats denote estimates and $C=\mathrm{diag}(c_\phi,c_\theta,c_\psi)$. For K, $n_z=0$, $n_\phi=y_{v,\theta}y_{v,\psi}$ and $d_\phi=J_y-J_z$, with cyclic permutations. SMC-K uses the SMC-S switch.
+\par\smallskip
+\begin{tabular*}{\textwidth}{@{\extracolsep{\fill}}llccc@{}}
+\toprule
+Design & Blocks in order & First & Second & Third\\
+\midrule
+\centerrows
+\bottomrule
+\end{tabular*}\par\smallskip
+ABS-M keeps ABS-S altitude control and adds a damping rate centered at 0.002. SMC-M uses scalar vertical dynamics with the shared switch. LQI and $G_0$ blocks follow integral, error and rate order. CD/CF use the log offsets shown (CF adds 75 zeros). Main LQI-F and all other offsets start at zero.\par
+\textit{Coordinates.} For $\kappa\in[-1,1]$ scale positive centers by $10^\kappa$ except $G_0$ by $1.5^\kappa$. F cross gains are $\kappa(0.5,0.12,0.025)_b u_i^\ast/(0.41,0.023,0.026,0.021)_j$ in block $b$, row $i$, column $j$, using SI units, 1 s normalization and $u^\ast=(20.601,0.5,0.5,0.1)$.\par
+\textit{LQI costs.} CD tunes 12 state pivots with input pivots $(u_i^\ast)^{-2}$. CF and LQI-F also tune the last three input pivots and use costs $LL^\top$. Scale unit lower triangles by pivot square roots by row. Unscaled strict lower entries span $\pm0.12$ (state) and $\pm0.4$ (input), giving $78+10-1=87$ coordinates.\par
+\textit{H weights.} With bandwidth $b$, weight load response by $(s/2+b)/(s+.001b)$ and complementary sensitivity by $(.2+.0084s)/(1+.004s)$, targeting a unit peak for the latter. Sequential least squares programming uses a 0.998 guard and 1.005 acceptance ceiling.
+\end{table*}

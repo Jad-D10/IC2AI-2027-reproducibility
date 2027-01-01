@@ -1,0 +1,5 @@
+{'support': 288, 'by_split': 5760, 'paired': 6624, 'changes': 9108, 'change_splits': 7920, 'coverage': 144}
+
+real	0m48.771s
+user	0m48.067s
+sys	0m0.605s

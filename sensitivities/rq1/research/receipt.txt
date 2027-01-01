@@ -1,0 +1,48 @@
+{
+  "assessment": {
+    "calls": 97344,
+    "decisions": 584064000,
+    "role_attempts": 98688,
+    "role_stops": 0,
+    "stops": 0
+  },
+  "cost": {
+    "E": {
+      "at_boundary": 219,
+      "proposals": 67620,
+      "starts": 420,
+      "train": 270480,
+      "train_stops": 1581,
+      "validation": 6720,
+      "validation_guards": {
+        "altitude": 9,
+        "pitch": 1
+      },
+      "validation_stops": 10
+    },
+    "T": {
+      "at_boundary": 123,
+      "proposals": 67620,
+      "starts": 420,
+      "train": 270480,
+      "train_stops": 1244,
+      "validation": 6720,
+      "validation_guards": {
+        "altitude": 8
+      },
+      "validation_stops": 8
+    }
+  },
+  "measured_worker_core_h": 0.8956391345611112,
+  "measured_worker_cpu_s": 3224.3008844200003,
+  "roles_by_training": {
+    "E": 253,
+    "T": 261
+  },
+  "simulated_this_study": 382944,
+  "status": "pass"
+}
+
+real	0m3.757s
+user	0m3.546s
+sys	0m0.203s

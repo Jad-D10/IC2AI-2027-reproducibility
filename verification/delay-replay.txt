@@ -1,0 +1,30 @@
+Verified and restored allocation-training
+Verified and restored constrained-pid-refinement
+Verified and restored delay-sensitivity
+Verified and restored lqi-budget
+Verified and restored nonlinear-budget
+Verified and restored nonlinear-feedback
+Verified and restored nonlinear-three-way
+Verified and restored pid-budget
+Verified and restored restricted-linear
+Verified and restored structured-pid-evaluation
+Verified and restored structured-pid-fit
+Verified and restored structured-pid-handoff
+Verified and restored supporting-extra
+Verified and restored supporting-source
+Verified all 2225 files against their release hashes.
+Historical identifiers in some metadata/source paths have been anonymized; see README.
+primary interaction {'numbers_checked': 12647, 'interval_sets': 111, 'verified_delay_panels': 5}
+repeat interaction {'numbers_checked': 12647, 'interval_sets': 111, 'verified_delay_panels': 5}
+primary 0 {'numbers_checked': 29628, 'interval_sets': 45, 'activity_screens': 1323, 'pair_rows': 63, 'split_pair_rows': 1260}
+repeat 0 {'numbers_checked': 29628, 'interval_sets': 45, 'activity_screens': 1323, 'pair_rows': 63, 'split_pair_rows': 1260}
+primary 2 {'numbers_checked': 49380, 'interval_sets': 75, 'activity_screens': 2205, 'pair_rows': 105, 'split_pair_rows': 2100}
+repeat 2 {'numbers_checked': 49380, 'interval_sets': 75, 'activity_screens': 2205, 'pair_rows': 105, 'split_pair_rows': 2100}
+primary 4 {'numbers_checked': 49380, 'interval_sets': 75, 'activity_screens': 2205, 'pair_rows': 105, 'split_pair_rows': 2100}
+repeat 4 {'numbers_checked': 49380, 'interval_sets': 75, 'activity_screens': 2205, 'pair_rows': 105, 'split_pair_rows': 2100}
+primary 6 {'numbers_checked': 49380, 'interval_sets': 75, 'activity_screens': 2205, 'pair_rows': 105, 'split_pair_rows': 2100}
+repeat 6 {'numbers_checked': 49380, 'interval_sets': 75, 'activity_screens': 2205, 'pair_rows': 105, 'split_pair_rows': 2100}
+primary 8 {'numbers_checked': 49380, 'interval_sets': 75, 'activity_screens': 2205, 'pair_rows': 105, 'split_pair_rows': 2100}
+repeat 8 {'numbers_checked': 49380, 'interval_sets': 75, 'activity_screens': 2205, 'pair_rows': 105, 'split_pair_rows': 2100}
+Verified delay checks, raw evidence and tables {'numbers_checked': 1460613, 'validation_winners': 240, 'decisions': 4138603990, 'attempts': 691200, 'guard_keys': 2979, 'levels': 420, 'interval_sets': 912, 'verified_delay_panels': 10, 'activity_screens': 20286, 'pair_rows': 966, 'split_pair_rows': 19320}
+Rank-kernel resampled medians 64600000 also checked by direct sorting 64600

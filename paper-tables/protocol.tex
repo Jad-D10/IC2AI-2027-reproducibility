@@ -1,0 +1,17 @@
+\caption{Evaluation panels at zero added delay.}\label{protocol}
+\setup
+\begin{tabular*}{\columnwidth}{@{\extracolsep{\fill}}llll@{}}
+\toprule
+Study & Splits & Panels & Validation criterion\\
+\midrule
+Nonlinear & 20 & T1, T2 & Stops then $J_e$, or match\\
+Allocation & 20 & A, B & Loss with fitting allocator\\
+Restricted & 12 & N1, N2 & $J_e$ under mean $V$ cap\\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Subsequent internal development}}\\
+Nonlinear & 20 & D0, D1 & As for T1, T2\\
+Restricted & 12 & LQI, P0, P1 & As for N1, N2\\
+Refinement & 12 & Local & Capped, fixed weights\\
+\bottomrule
+\end{tabular*}\par\smallskip
+Panels share fits within each pair. Each has 96 shared cases except Local (96 per split). T1/T2 use PCG64 root 820261227, zero-based keys (panel, case, 0 for scenario or 1 for noise).

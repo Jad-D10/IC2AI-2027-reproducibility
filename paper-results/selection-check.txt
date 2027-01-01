@@ -1,0 +1,228 @@
+short ABS M/S complete slots 180 eligible 31 winners 14
+  eligible 0 ms: 185/248 hits; min-max 3-8, >=4 hits 28
+  eligible 8 ms: 99/248 hits; min-max 0-6, >=4 hits 12
+  winner 0 ms: 85/112 hits; min-max 4-8, >=4 hits 14
+  winner 8 ms: 39/112 hits; min-max 0-5, >=4 hits 5
+  split -> hits (0,8 ms) {1: (7, 3), 4: (6, 3), 5: (4, 4), 6: (8, 0), 7: (6, 2), 8: (7, 2), 9: (4, 4), 10: (4, 4), 11: (7, 5), 13: (6, 2), 14: (7, 3), 16: (7, 1), 18: (5, 4), 20: (7, 2)}
+short ABS M/K complete slots 156 eligible 16 winners 11
+  eligible 0 ms: 98/128 hits; min-max 4-8, >=4 hits 16
+  eligible 8 ms: 60/128 hits; min-max 0-6, >=4 hits 9
+  winner 0 ms: 70/88 hits; min-max 5-8, >=4 hits 11
+  winner 8 ms: 39/88 hits; min-max 0-6, >=4 hits 5
+  split -> hits (0,8 ms) {1: (8, 0), 2: (5, 3), 4: (6, 3), 5: (8, 6), 6: (5, 4), 7: (6, 4), 9: (5, 5), 10: (7, 3), 11: (5, 3), 15: (7, 2), 19: (8, 6)}
+  matched K gains also selected unrestricted in same split [2, 4, 6, 7, 9, 11]
+short SMC M/K- complete slots 180 eligible 22 winners 10
+  eligible 0 ms: 123/176 hits; min-max 2-8, >=4 hits 21
+  eligible 8 ms: 76/176 hits; min-max 0-7, >=4 hits 11
+  winner 0 ms: 56/80 hits; min-max 2-8, >=4 hits 9
+  winner 8 ms: 38/80 hits; min-max 0-6, >=4 hits 7
+  split -> hits (0,8 ms) {1: (6, 2), 6: (5, 6), 9: (8, 0), 10: (5, 5), 13: (6, 4), 14: (2, 6), 17: (6, 4), 18: (7, 2), 19: (6, 5), 20: (5, 4)}
+short SMC M/K+ complete slots 180 eligible 6 winners 5
+  eligible 0 ms: 36/48 hits; min-max 5-8, >=4 hits 6
+  eligible 8 ms: 16/48 hits; min-max 1-6, >=4 hits 1
+  winner 0 ms: 30/40 hits; min-max 5-8, >=4 hits 5
+  winner 8 ms: 14/40 hits; min-max 1-6, >=4 hits 1
+  split -> hits (0,8 ms) {1: (8, 1), 2: (5, 6), 5: (5, 3), 17: (6, 2), 20: (6, 2)}
+short SMC M/S complete slots 180 eligible 7 winners 5
+  eligible 0 ms: 35/56 hits; min-max 3-8, >=4 hits 4
+  eligible 8 ms: 34/56 hits; min-max 1-7, >=4 hits 5
+  winner 0 ms: 29/40 hits; min-max 3-8, >=4 hits 4
+  winner 8 ms: 24/40 hits; min-max 1-7, >=4 hits 3
+  split -> hits (0,8 ms) {1: (8, 1), 6: (3, 7), 9: (7, 7), 19: (5, 7), 20: (6, 2)}
+final ABS M/S complete slots 180 eligible 133 winners 18
+final ABS M/K complete slots 120 eligible 69 winners 10
+final SMC M/K- complete slots 180 eligible 37 winners 6
+final SMC M/K+ complete slots 180 eligible 0 winners 0
+final SMC M/S complete slots 180 eligible 0 winners 0
+ABS short shared splits 8 same M gains 6
+Points from archived flights, marginal 95% limits from paired.csv
+short T1 ABS M/S joint hits 918/1344 split Jt lower/higher 10/4 range -15.83 to +6.53%
+  Jt -5.60 [-9.09, -1.92] %
+  Je -6.09 [-8.84, -3.24] %
+  V +0.09 [-1.33, +1.66] %
+  X -0.69 [-1.48, +0.08] %
+short T1 ABS M/S free hits 886/1920 split Jt lower/higher 14/6 range -18.56 to +6.72%
+  Jt -4.27 [-7.74, -0.98] %
+  Je -5.72 [-8.13, -3.42] %
+  V +2.79 [-0.36, +6.68] %
+  X +0.29 [-1.14, +1.75] %
+short T1 ABS M/K joint hits 689/1056 split Jt lower/higher 3/8 range -24.79 to +13.46%
+  Jt +1.21 [-6.45, +8.46] %
+  Je -7.36 [-11.32, -3.37] %
+  V +0.13 [-1.66, +1.87] %
+  X +0.02 [-0.98, +0.97] %
+short T1 ABS M/K free hits 578/1920 split Jt lower/higher 12/8 range -19.82 to +9.29%
+  Jt -3.94 [-8.03, +0.41] %
+  Je -9.04 [-12.20, -5.78] %
+  V +2.82 [-2.58, +8.81] %
+  X -0.68 [-2.55, +1.28] %
+short T1 SMC M/K- joint hits 622/960 split Jt lower/higher 7/3 range -11.67 to +8.72%
+  Jt -3.42 [-7.53, +1.26] %
+  Je -7.35 [-10.00, -4.44] %
+  V +1.96 [+0.13, +3.73] %
+  X +2.20 [+1.26, +3.09] %
+short T1 SMC M/K- free hits 568/1920 split Jt lower/higher 16/4 range -18.57 to +4.79%
+  Jt -6.59 [-10.41, -2.00] %
+  Je -9.27 [-13.08, -4.93] %
+  V +7.88 [+3.60, +12.13] %
+  X +3.33 [+1.98, +4.65] %
+short T1 SMC M/K+ joint hits 314/480 split Jt lower/higher 1/4 range -2.58 to +20.05%
+  Jt +7.17 [+0.39, +15.02] %
+  Je +9.12 [+6.24, +12.19] %
+  V +2.96 [+1.47, +4.26] %
+  X -0.49 [-1.59, +0.63] %
+short T1 SMC M/K+ free hits 88/1920 split Jt lower/higher 11/9 range -17.23 to +18.35%
+  Jt -0.36 [-4.45, +4.64] %
+  Je +1.32 [-2.59, +5.70] %
+  V +18.70 [+14.63, +22.79] %
+  X +2.77 [+1.56, +3.96] %
+short T1 SMC M/S joint hits 271/480 split Jt lower/higher 1/4 range -2.27 to +20.19%
+  Jt +8.06 [+0.57, +15.73] %
+  Je +7.92 [+3.20, +12.36] %
+  V +2.59 [-1.27, +5.66] %
+  X -1.01 [-2.21, +0.27] %
+short T1 SMC M/S free hits 62/1920 split Jt lower/higher 13/7 range -18.24 to +18.44%
+  Jt -3.02 [-7.44, +2.12] %
+  Je +0.30 [-3.17, +4.56] %
+  V +20.24 [+16.09, +24.32] %
+  X +2.39 [+1.30, +3.47] %
+final T1 ABS M/S joint hits 1289/1728 split Jt lower/higher 15/3 range -17.02 to +3.94%
+  Jt -3.09 [-5.72, -0.58] %
+  Je -6.13 [-8.21, -4.19] %
+  V +1.20 [-0.12, +2.57] %
+  X +0.16 [-0.42, +0.79] %
+final T1 ABS M/S free hits 1321/1920 split Jt lower/higher 17/3 range -17.33 to +3.94%
+  Jt -2.93 [-5.56, -0.49] %
+  Je -6.52 [-8.73, -4.50] %
+  V +1.04 [-0.64, +2.74] %
+  X +0.03 [-0.72, +0.81] %
+final T1 ABS M/K joint hits 621/960 split Jt lower/higher 5/5 range -19.17 to +6.99%
+  Jt -1.70 [-7.43, +3.56] %
+  Je -8.67 [-11.80, -5.92] %
+  V +1.87 [+0.16, +3.77] %
+  X -0.38 [-1.34, +0.63] %
+final T1 ABS M/K free hits 1115/1920 split Jt lower/higher 7/13 range -19.17 to +10.58%
+  Jt -0.04 [-4.21, +4.24] %
+  Je -8.35 [-10.97, -5.86] %
+  V +2.30 [+0.81, +3.91] %
+  X +0.05 [-0.94, +1.01] %
+final T1 SMC M/K- free hits 659/1920 split Jt lower/higher 16/4 range -10.60 to +2.08%
+  Jt -3.61 [-7.25, +1.52] %
+  Je -5.29 [-8.90, -0.51] %
+  V +7.32 [+4.62, +10.47] %
+  X +2.69 [+1.86, +3.59] %
+final T1 SMC M/K- joint hits 330/576 split Jt lower/higher 4/2 range -6.54 to +0.92%
+  Jt -3.15 [-7.41, +1.77] %
+  Je -3.78 [-8.00, +0.68] %
+  V +2.24 [-0.17, +4.53] %
+  X +1.79 [+0.67, +2.97] %
+final T1 SMC M/K+ free hits 33/1920 split Jt lower/higher 6/14 range -10.92 to +8.91%
+  Jt +1.97 [-1.81, +7.45] %
+  Je +5.18 [+1.43, +10.11] %
+  V +18.74 [+16.10, +21.82] %
+  X +2.06 [+1.26, +2.87] %
+final T1 SMC M/S free hits 36/1920 split Jt lower/higher 5/15 range -6.31 to +9.65%
+  Jt +2.11 [-1.45, +7.46] %
+  Je +5.39 [+1.65, +10.39] %
+  V +19.00 [+16.27, +22.15] %
+  X +2.16 [+1.34, +2.97] %
+short T2 ABS M/S joint hits 914/1344 split Jt lower/higher 10/4 range -15.52 to +7.44%
+  Jt -5.61 [-8.95, -2.06] %
+  Je -6.20 [-8.86, -3.40] %
+  V -0.43 [-2.00, +1.16] %
+  X -0.69 [-1.45, -0.01] %
+short T2 ABS M/S free hits 932/1920 split Jt lower/higher 12/8 range -18.15 to +7.77%
+  Jt -4.04 [-7.55, -0.68] %
+  Je -5.77 [-8.07, -3.41] %
+  V +2.28 [-0.94, +6.23] %
+  X +0.22 [-1.10, +1.56] %
+short T2 ABS M/K joint hits 671/1056 split Jt lower/higher 3/8 range -27.07 to +13.51%
+  Jt -0.16 [-7.92, +7.11] %
+  Je -7.92 [-12.16, -3.52] %
+  V +0.05 [-1.85, +1.93] %
+  X +0.28 [-0.58, +1.10] %
+short T2 ABS M/K free hits 586/1920 split Jt lower/higher 14/6 range -22.23 to +8.88%
+  Jt -5.12 [-9.11, -0.93] %
+  Je -9.85 [-13.13, -6.49] %
+  V +2.75 [-2.76, +8.86] %
+  X -0.19 [-1.88, +1.60] %
+short T2 SMC M/K- joint hits 619/960 split Jt lower/higher 7/3 range -11.76 to +8.70%
+  Jt -3.50 [-7.19, +0.43] %
+  Je -7.40 [-9.77, -4.82] %
+  V +1.75 [-0.11, +3.42] %
+  X +2.27 [+1.41, +3.05] %
+short T2 SMC M/K- free hits 572/1920 split Jt lower/higher 16/4 range -20.23 to +5.80%
+  Jt -7.62 [-10.81, -4.01] %
+  Je -10.07 [-13.30, -6.58] %
+  V +7.81 [+3.54, +12.11] %
+  X +3.35 [+2.04, +4.58] %
+short T2 SMC M/K+ joint hits 334/480 split Jt lower/higher 1/4 range -2.34 to +22.70%
+  Jt +8.12 [+1.18, +16.80] %
+  Je +10.54 [+7.42, +13.65] %
+  V +2.65 [+1.18, +3.92] %
+  X -0.49 [-1.53, +0.57] %
+short T2 SMC M/K+ free hits 101/1920 split Jt lower/higher 11/9 range -18.93 to +18.03%
+  Jt -1.31 [-4.95, +2.34] %
+  Je +1.34 [-2.04, +4.95] %
+  V +18.70 [+14.63, +22.73] %
+  X +2.63 [+1.48, +3.79] %
+short T2 SMC M/S joint hits 286/480 split Jt lower/higher 1/4 range -2.58 to +22.83%
+  Jt +9.18 [+1.23, +18.06] %
+  Je +9.45 [+3.95, +14.52] %
+  V +2.28 [-1.69, +5.23] %
+  X -0.95 [-1.95, +0.19] %
+short T2 SMC M/S free hits 71/1920 split Jt lower/higher 13/7 range -20.09 to +18.10%
+  Jt -4.24 [-8.44, +0.08] %
+  Je +0.01 [-3.00, +3.39] %
+  V +20.30 [+16.16, +24.42] %
+  X +2.34 [+1.28, +3.36] %
+final T2 ABS M/S joint hits 1285/1728 split Jt lower/higher 14/4 range -16.89 to +5.93%
+  Jt -2.71 [-5.24, -0.28] %
+  Je -6.01 [-7.91, -4.20] %
+  V +0.81 [-0.54, +2.17] %
+  X +0.09 [-0.41, +0.62] %
+final T2 ABS M/S free hits 1326/1920 split Jt lower/higher 16/4 range -17.41 to +5.93%
+  Jt -2.67 [-5.12, -0.33] %
+  Je -6.48 [-8.49, -4.55] %
+  V +0.66 [-0.99, +2.32] %
+  X -0.04 [-0.74, +0.67] %
+final T2 ABS M/K joint hits 655/960 split Jt lower/higher 5/5 range -19.83 to +5.16%
+  Jt -2.47 [-7.95, +2.27] %
+  Je -9.49 [-12.60, -6.76] %
+  V +1.66 [-0.05, +3.57] %
+  X -0.16 [-0.88, +0.54] %
+final T2 ABS M/K free hits 1197/1920 split Jt lower/higher 9/11 range -19.83 to +13.15%
+  Jt -0.80 [-4.76, +3.08] %
+  Je -9.11 [-11.92, -6.51] %
+  V +2.08 [+0.55, +3.69] %
+  X +0.25 [-0.55, +1.07] %
+final T2 SMC M/K- free hits 696/1920 split Jt lower/higher 17/3 range -10.66 to +1.54%
+  Jt -4.65 [-6.90, -2.24] %
+  Je -6.23 [-8.72, -3.43] %
+  V +7.60 [+4.80, +10.77] %
+  X +2.84 [+2.04, +3.68] %
+final T2 SMC M/K- joint hits 339/576 split Jt lower/higher 5/1 range -7.45 to +1.54%
+  Jt -3.67 [-7.02, -0.40] %
+  Je -4.42 [-8.08, -0.67] %
+  V +2.35 [-0.20, +4.71] %
+  X +2.00 [+0.91, +3.12] %
+final T2 SMC M/K+ free hits 32/1920 split Jt lower/higher 6/14 range -12.00 to +8.00%
+  Jt +0.77 [-1.86, +3.33] %
+  Je +4.85 [+2.27, +7.73] %
+  V +19.01 [+16.21, +22.14] %
+  X +1.99 [+1.24, +2.75] %
+final T2 SMC M/S free hits 35/1920 split Jt lower/higher 6/14 range -6.84 to +8.70%
+  Jt +0.94 [-1.33, +3.34] %
+  Je +5.08 [+2.57, +7.90] %
+  V +19.27 [+16.40, +22.47] %
+  X +2.08 [+1.31, +2.85] %
+No estimate flags or norm series in T rows. Unrestricted mass counts only:
+panel role status attempts mass_le0 any_J_le0 either triangle_broken
+T1 short-R complete 1920 903 0 903 981
+T2 short-R complete 1920 744 0 744 1025
+Separate E panels: unrestricted M, n, mean flight peak, maximum, fraction > 1
+E1 M483-M 1920 0.00037197394819087727 0.003372965445932076 0.0
+E1 M7206-M 1920 0.0005457848000916646 0.005343407529207821 0.0
+E2 M483-M 1920 0.00036109151015432955 0.005780437053414944 0.0
+E2 M7206-M 1920 0.0005373543550726853 0.009325917194468989 0.0
+PASS: frozen selection, delay counts, 191424 test row schemas, selected point summaries and activity hits.

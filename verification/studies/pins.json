@@ -1,0 +1,76 @@
+{
+  "rq1": {
+    "plan_commit": "4fa6c3ebb94528527a393fc2921636fca0214090",
+    "design_sha256": "7da4e0dc66145d8393a9222a61647fdafb9d7f8237ea35f750b4ef5e992cc5a4",
+    "evidence_commit": "ff3949c20fb75ac0d32dec974c0520db700c55a3",
+    "study_manifest_sha256": "6f29922501dd0b6218e06819c7a6d39379b8a737f135e8d643d1100db2bb7b77",
+    "method_sources_sha256": {
+      "ic2ai/campaign9/protocol/CROSSOVER.md": "97363a31f3d420c4b2a82c5734f6447ead214c1e19924f8caecb4d59083b793a",
+      "ic2ai/campaign9/pilot/RETUNING.md": "bd7e6f987f13443b3bbbd35fc02bd4e287d0cdee9959f4b61f2bbde568df0503",
+      "ic2ai/campaign8/protocol/PROTOCOL.md": "498b75fa5d11bec38307adec20f4cbe2030e538cd8ae51d609b5a102f36c35ac"
+    },
+    "frozen_before_assessment": {
+      "evidence": {
+        "commit": "05b4f7d9d29ff1b0c4e09225a3ef74663bd9bffb",
+        "files": [
+          "lock.json",
+          "choices.csv",
+          "support.csv",
+          "options.csv",
+          "endpoints.csv"
+        ]
+      }
+    },
+    "external_inputs_bundled": {
+      "reference/paired.csv": {
+        "source": "ic2ai/campaign8/comparison/analysis/paired.csv",
+        "sha256": "6b42c46150ccefff4ab244d59c451cfc7e9a81d852b4a23498baf1eb4e9cbf98"
+      },
+      "reference/support.csv": {
+        "source": "ic2ai/campaign8/comparison/analysis/support.csv",
+        "sha256": "66ab67c9be84738cbe5560755afa982feb804a22ae84b6a8228f7b70e9098d31"
+      }
+    }
+  },
+  "rq2": {
+    "plan_commit": "ae05c0303b0a6e8e056caa1df7545f7b561ecfc7",
+    "design_sha256": "24273da2b1a49f358d7aef882537ff6dbb6e9c5ffb8e2c94a86807792a28de5c",
+    "evidence_commit": "e741bd29fb4308294d4221f9be5be38a4edd292d",
+    "study_manifest_sha256": "a2a08a9d1c471e137b4882fbf6cab29d8772a587425a7205bc5d8b0140c8dca3",
+    "method_sources_sha256": {
+      "ic2ai/campaign5/matched/PROTOCOL.md": "a03c033d8ed4b88cd20d4244d1dd9f6a4f139fb2f4ac9ec214a8e5e92c1c163b",
+      "ic2ai/campaign7/delay/PROTOCOL.md": "aa1ec7dc85dd94e187bd7a5a47ae8d0513f4b0191b77ae48caf3825575850996",
+      "ic2ai/campaign7/audit/STABILITY.md": "d8a2ec88d5dbea55bc3ca326ef5b85c60c46f3d290da95c96d132f3f22db3fa5"
+    },
+    "frozen_before_assessment": {
+      "pilot": {
+        "commit": "ea08ef7a01a532d5dbcde8ace4743b37b08cd4aa",
+        "files": [
+          "selection.csv",
+          "starts.csv",
+          "exact.csv",
+          "fit.json"
+        ]
+      },
+      "extension": {
+        "commit": "be26cd50f8553d5e64854480fcb204b2601394d5",
+        "files": [
+          "selection.csv",
+          "starts.csv",
+          "exact.csv",
+          "fit.json"
+        ]
+      }
+    },
+    "external_inputs_bundled": {
+      "confidence.py": {
+        "source": "ic2ai/campaign5/matched/confidence.py",
+        "sha256": "ac064c2f7329375cc6d20e51c5453cd51ee0bdbd92ee9c3025e88d3f2538eb12"
+      },
+      "rank.c": {
+        "source": "ic2ai/campaign7/delay/rank.c",
+        "sha256": "eb264526f7d15631bbb1a32f3f1a0414ebae0ec91a2540469e0a967a35f3fac3"
+      }
+    }
+  }
+}

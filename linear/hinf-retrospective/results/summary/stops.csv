@@ -1,0 +1,5 @@
+panel,reference,attempts,joint,H_only_stop,ref_only_stop,both_stop,mean,lo,hi,draws
+N1,CD,1152,1152,0,0,0,0.0,0.0,0.0,5000
+N1,CF,1152,1152,0,0,0,0.0,0.0,0.0,5000
+N2,CD,1152,1152,0,0,0,0.0,0.0,0.0,5000
+N2,CF,1152,1152,0,0,0,0.0,0.0,0.0,5000

@@ -1,0 +1,1 @@
+{"starts": 216, "proposals": 34776, "conditions": 113788, "fits": 72, "infeasible": 0}

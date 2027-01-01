@@ -1,0 +1,7 @@
+# Campaign 8 descriptive outputs
+
+The paired analysis and inferential targets were fixed in [the pre-fit design](DESIGN.md). This note details the ancillary Campaign 8 output before new testing. It changes no fits, selections, primary analysis or test cases. Use the same frozen roles throughout.
+
+* Report all five overlapping Campaign 8 strata and their complements, with support, stops, hits and Jt changes for the four ranking procedures. The strata are mass at least 115% of nominal, an inertia deviation of at least 20%, any effectiveness below 0.85, vertical load at least 10 N in magnitude, and absolute moment bias at least 0.4 N m. These summaries do not isolate causal effects.
+* For the unrestricted S, K and M choices within family, use the original Campaign 8 accounting on common triple completions. The signed mean log(S/M) splits into mean log(S/K) plus mean log(K/M). Use the inherited ratio display rule requiring all splits, no undefined total draws and a lower bound above log(1.05). Report nonpositive denominator draw counts. A blank fraction means the display criterion failed. This arithmetic uses a different direction from the M/S percentage in the main analysis. Never sum separately matched effects.
+* Preserve the historical descriptive screen exactly as specified in the [Campaign 8 screen](reference/decision.py). It is supplementary only. The aligned result is interpreted using estimates, intervals, activity and support.
